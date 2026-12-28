@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="飞V 深度测评">
+  <defs>
+    <linearGradient id="g-1695295898" x1="0.07" y1="0" x2="1" y2="0.89">
+      <stop offset="0%" stop-color="#8C351D"/>
+      <stop offset="100%" stop-color="#B54727"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1695295898)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#FFD07A"/>
+  <rect x="72" y="108" width="167" height="40" rx="4" fill="#FFD07A"/>
+  <text x="155.5" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">TOP #11</text>
+  <text x="257" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#F1CBBF">REVIEW · 参考分 9.1</text>
+  <text x="72" y="310" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#FFF8F3">飞V 深度测评</text>
+  <rect x="72" y="425" width="84" height="6" fill="#1B1E24"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#F1CBBF">¥4.9/月起 · 100 GB/月（含 200 GB 不限时包）</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#F1CBBF">jichangtizi.pro · #198</text>
+  <g transform="translate(788, 152)">
+    <rect width="336" height="336" rx="12" fill="#742B17" stroke="#C86446" stroke-width="2"/>
+    <rect width="336" height="9" rx="4" fill="#FFD07A"/>
+    <text x="168" y="161.28" font-family="ui-monospace, Menlo, sans-serif" font-size="78" font-weight="800" fill="#FFD07A" text-anchor="middle">9.1</text>
+    <text x="168" y="225.12" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="24" font-weight="700" fill="#FFF8F3" text-anchor="middle">¥4.9/月起</text>
+    <text x="168" y="288.96" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#F1CBBF" text-anchor="middle">REVIEW · 参考分 9.1</text>
+  </g>
+</svg>

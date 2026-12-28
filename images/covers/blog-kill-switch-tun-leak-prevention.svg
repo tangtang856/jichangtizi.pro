@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="什么情况下会出现流量漏出？了解 TUN 模式与断开保护">
+  <defs>
+    <linearGradient id="g-2496262287" x1="0.25" y1="0" x2="1" y2="0.99">
+      <stop offset="0%" stop-color="#24333F"/>
+      <stop offset="100%" stop-color="#314656"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-2496262287)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#F2B14C"/>
+  <rect x="72" y="108" width="110" height="40" rx="4" fill="#F2B14C"/>
+  <text x="127" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">隐私安全</text>
+  <text x="200" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9EB1BF">BLOG · 2026-12-20</text>
+  <text x="72" y="280" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F0F4F7">什么情况下会出现流量漏出</text>
+  <text x="72" y="342" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F0F4F7">？了解 TUN 模式与断开保护</text>
+  <rect x="72" y="425" width="84" height="6" fill="#E36B44"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#9EB1BF">隐私安全 · 实用整理 · jichangtizi.pro</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9EB1BF">jichangtizi.pro · #787</text>
+  <rect x="760" y="120" width="372" height="410" rx="12" fill="#2B3E4D" stroke="#42596B" stroke-width="1.5"/><clipPath id="cl-6232834"><rect x="760" y="120" width="372" height="410" rx="12"/></clipPath><g clip-path="url(#cl-6232834)"><polygon points="714.440177442506,550 759.2439846894704,550 892.6022290266119,100 847.7984217796475,100" fill="#F2B14C" opacity="0.83"/><polygon points="774.6844548756656,550 797.7777762954522,550 856.7791205678534,100 833.6857991480667,100" fill="#E36B44" opacity="0.56"/><polygon points="856.3013096663967,550 900.5840485620179,550 982.594974598182,100 938.3122357025609,100" fill="#F0F4F7" opacity="0.51"/><polygon points="927.6881651649518,550 965.6988814323475,550 1037.087622933489,100 999.0769066660931,100" fill="#F2B14C" opacity="0.50"/><polygon points="1003.659441419478,550 1032.406972644917,550 1143.921985552247,100 1115.1744543268078,100" fill="#E36B44" opacity="0.49"/><polygon points="1069.5211149535276,550 1098.295431733331,550 1152.1488014307938,100 1123.3744846509903,100" fill="#F0F4F7" opacity="0.41"/><polygon points="1147.1310432826701,550 1191.6612371312056,550 1309.9400776809614,100 1265.409883832426,100" fill="#F2B14C" opacity="0.82"/></g>
+</svg>

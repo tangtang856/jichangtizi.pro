@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Shadowsocks、Trojan、VLESS 与 Hysteria2 协议对比指南">
+  <defs>
+    <linearGradient id="g-379746461" x1="0.29" y1="0" x2="1" y2="0.95">
+      <stop offset="0%" stop-color="#EDE4D2"/>
+      <stop offset="100%" stop-color="#DFD2B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-379746461)"/>
+  
+  <rect x="0" y="0" width="1200" height="12" fill="#33526B"/>
+  <rect x="64" y="108" width="410" height="455" rx="12" fill="#D5C7AC" stroke="#C0B193" stroke-width="1.5"/><path d="M76 307.5 C176.3 291.4, 335.0 197.4, 462 368.6" fill="none" stroke="#33526B" stroke-width="2.4" opacity="0.52"/><path d="M76 445.2 C234.2 230.9, 386.7 173.9, 462 239.3" fill="none" stroke="#C8431A" stroke-width="2.8" opacity="0.74"/><path d="M76 321.9 C151.5 134.4, 351.0 470.9, 462 196.9" fill="none" stroke="#242018" stroke-width="2.5" opacity="0.74"/><path d="M76 519.1 C160.0 547.6, 340.3 149.9, 462 498.2" fill="none" stroke="#33526B" stroke-width="2.6" opacity="0.59"/><path d="M76 383.6 C247.8 151.4, 388.8 382.2, 462 412.7" fill="none" stroke="#C8431A" stroke-width="2.7" opacity="0.78"/><path d="M76 526.3 C167.6 256.8, 316.0 201.1, 462 313.2" fill="none" stroke="#242018" stroke-width="3.3" opacity="0.61"/><path d="M76 448.9 C242.5 356.2, 382.1 237.2, 462 349.6" fill="none" stroke="#33526B" stroke-width="1.9" opacity="0.67"/><path d="M76 387.6 C260.0 295.6, 327.2 523.9, 462 510.3" fill="none" stroke="#C8431A" stroke-width="3.5" opacity="0.89"/><path d="M76 262.6 C241.4 354.7, 390.4 242.4, 462 266.7" fill="none" stroke="#242018" stroke-width="2.1" opacity="0.77"/><path d="M76 403.1 C247.9 335.2, 378.2 407.8, 462 347.5" fill="none" stroke="#33526B" stroke-width="2.0" opacity="0.68"/>
+  <rect x="530" y="128" width="92" height="40" rx="20" fill="#C8431A"/>
+  <text x="576" y="155" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#EDE4D2" text-anchor="middle">知识库</text>
+  <text x="640" y="155" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#605849">WIKI · 02</text>
+  <text x="530" y="288" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#242018">Shadowsocks、Trojan、VLES</text>
+  <text x="530" y="350" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#242018">S 与 Hysteria2 协议对比…</text>
+  <line x1="530" y1="436" x2="1120" y2="436" stroke="#C0B193" stroke-width="2"/>
+  <text x="530" y="484" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#605849">基础百科 · 通俗图解指南</text>
+  <text x="1120" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#605849" text-anchor="end">JICHANGTIZI.PRO · #561</text>
+</svg>

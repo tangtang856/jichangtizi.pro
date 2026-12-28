@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="开启代理时如何安全访问内网 NAS 与打印机？局域网绕过配置">
+  <defs>
+    <linearGradient id="g-1936990889" x1="0.36" y1="0" x2="1" y2="0.74">
+      <stop offset="0%" stop-color="#1C2636"/>
+      <stop offset="100%" stop-color="#29384F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1936990889)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#48B894"/>
+  <rect x="72" y="108" width="110" height="40" rx="4" fill="#48B894"/>
+  <text x="127" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">隐私安全</text>
+  <text x="200" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9DAABA">BLOG · 2026-12-24</text>
+  <text x="72" y="280" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F2F5F9">开启代理时如何安全访问内</text>
+  <text x="72" y="342" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F2F5F9">网 NAS 与打印机？局域网…</text>
+  <rect x="72" y="425" width="84" height="6" fill="#F09D51"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#9DAABA">隐私安全 · 实用整理 · jichangtizi.pro</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9DAABA">jichangtizi.pro · #189</text>
+  <rect x="760" y="120" width="372" height="410" rx="12" fill="#243146" stroke="#3B4D6A" stroke-width="1.5"/><polygon points="777,258.3333333333333 885.6666666666666,137 885.6666666666666,258.3333333333333" fill="#3B4D6A" opacity="0.8"/><path d="M891.6666666666666 258.3333333333333 A108.66666666666667 108.66666666666667 0 0 1 1000.3333333333333 137" fill="none" stroke="#F09D51" stroke-width="6"/><polygon points="1006.3333333333334,258.3333333333333 1115,137 1115,258.3333333333333" fill="#29384F" opacity="0.8"/><path d="M777 385.66666666666663 A108.66666666666667 108.66666666666667 0 0 1 885.6666666666666 264.3333333333333" fill="none" stroke="#3B4D6A" stroke-width="6"/><polygon points="891.6666666666666,385.66666666666663 1000.3333333333333,264.3333333333333 1000.3333333333333,385.66666666666663" fill="#29384F" opacity="0.8"/><rect x="1006.3" y="264.3" width="108.7" height="121.3" rx="4" fill="#F09D51" opacity="0.91"/><rect x="777.0" y="391.7" width="108.7" height="121.3" rx="4" fill="#F2F5F9" opacity="0.81"/><circle cx="946.0" cy="452.3" r="47.8" fill="#29384F" opacity="0.91"/><rect x="1010.3333333333334" y="395.66666666666663" width="100.66666666666667" height="113.33333333333333" rx="3" fill="none" stroke="#29384F" stroke-width="3"/>
+</svg>

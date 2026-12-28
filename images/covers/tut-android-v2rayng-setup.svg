@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Android v2rayNG 导入订阅与常用协议配置指南">
+  <defs>
+    <linearGradient id="g-271571372" x1="0.10" y1="0" x2="1" y2="0.83">
+      <stop offset="0%" stop-color="#EDE4D2"/>
+      <stop offset="100%" stop-color="#DFD2B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-271571372)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#C0B193" stroke-width="2"/>
+  <rect x="76" y="102" width="167" height="40" rx="4" fill="#242018"/>
+  <text x="159.5" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#EDE4D2" text-anchor="middle">Android</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#33526B" text-anchor="end">#972</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#242018">Android v2rayNG 导入订阅</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#242018">与常用协议配置指南</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#33526B"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#605849">分步教程 · Android · 约 8 分钟</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#605849">GUIDE · 入门 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#D5C7AC" stroke="#C0B193" stroke-width="1.5"/><path d="M770 343.0 C932.7 333.4, 1044.8 382.7, 1114 288.8" fill="none" stroke="#33526B" stroke-width="4.5" opacity="0.56"/><path d="M770 210.5 C852.0 196.2, 1022.8 499.0, 1114 500.5" fill="none" stroke="#C8431A" stroke-width="3.0" opacity="0.67"/><path d="M770 201.5 C851.4 183.6, 1027.5 347.1, 1114 210.3" fill="none" stroke="#242018" stroke-width="4.1" opacity="0.62"/><path d="M770 257.3 C867.7 470.4, 993.6 452.3, 1114 503.1" fill="none" stroke="#33526B" stroke-width="4.2" opacity="0.51"/><path d="M770 482.5 C837.8 213.8, 1018.1 483.4, 1114 406.5" fill="none" stroke="#C8431A" stroke-width="3.4" opacity="0.88"/><path d="M770 465.4 C874.1 540.6, 970.8 173.3, 1114 339.8" fill="none" stroke="#242018" stroke-width="4.3" opacity="0.52"/><path d="M770 427.7 C854.8 166.1, 1029.5 540.5, 1114 183.2" fill="none" stroke="#33526B" stroke-width="3.1" opacity="0.76"/><path d="M770 352.7 C879.7 314.1, 943.1 446.3, 1114 340.0" fill="none" stroke="#C8431A" stroke-width="3.3" opacity="0.55"/>
+</svg>

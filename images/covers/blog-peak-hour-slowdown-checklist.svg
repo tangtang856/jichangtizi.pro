@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="晚高峰节点变慢怎么办？7 步快速排查本地还是线路问题">
+  <defs>
+    <linearGradient id="g-3218668712" x1="0.10" y1="0" x2="1" y2="0.72">
+      <stop offset="0%" stop-color="#F7E7DF"/>
+      <stop offset="100%" stop-color="#EDD2C5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-3218668712)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#D4B09F" stroke-width="2"/>
+  <rect x="76" y="102" width="110" height="40" rx="4" fill="#2B1F1B"/>
+  <text x="131" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#F7E7DF" text-anchor="middle">专题笔记</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#B63A17" text-anchor="end">#612</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#2B1F1B">晚高峰节点变慢怎么办？7</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#2B1F1B">步快速排查本地还是线路…</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#B63A17"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#6F544A">专题笔记 · 实用整理 · jichangtizi.pro</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#6F544A">BLOG · 2026-12-15 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#E6C6B7" stroke="#D4B09F" stroke-width="1.5"/><circle cx="942" cy="358" r="38.6" fill="none" stroke="#D4B09F" stroke-width="1.4"/><circle cx="942" cy="358" r="77.3" fill="none" stroke="#D4B09F" stroke-width="1.4"/><circle cx="942" cy="358" r="115.9" fill="none" stroke="#D4B09F" stroke-width="1.4"/><circle cx="942" cy="358" r="154.6" fill="none" stroke="#D4B09F" stroke-width="1.4"/><path d="M1018.4 371.5 A77.6 77.6 0 0 1 1005.6 402.4" fill="none" stroke="#B63A17" stroke-width="13.8" stroke-linecap="round" opacity="0.82"/><path d="M1051.5 345.3 A110.2 110.2 0 0 1 1044.1 399.5" fill="none" stroke="#2B4C65" stroke-width="8.0" stroke-linecap="round" opacity="0.82"/><path d="M1044.7 357.7 A102.7 102.7 0 0 1 959.0 459.3" fill="none" stroke="#2B1F1B" stroke-width="6.5" stroke-linecap="round" opacity="0.82"/><path d="M902.2 278.7 A88.8 88.8 0 0 1 993.9 286.0" fill="none" stroke="#2B4C65" stroke-width="8.6" stroke-linecap="round" opacity="0.82"/><path d="M801.6 385.3 A143.0 143.0 0 0 1 845.1 252.7" fill="none" stroke="#2B1F1B" stroke-width="14.2" stroke-linecap="round" opacity="0.82"/><circle cx="942" cy="358" r="10" fill="#B63A17"/>
+</svg>

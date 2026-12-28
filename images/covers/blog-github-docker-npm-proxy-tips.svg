@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="开发者使用 GitHub、Docker 与 npm：镜像加速与代理分流结合">
+  <defs>
+    <linearGradient id="g-4030150114" x1="0.37" y1="0" x2="1" y2="0.94">
+      <stop offset="0%" stop-color="#EDE4D2"/>
+      <stop offset="100%" stop-color="#DFD2B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-4030150114)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#C0B193" stroke-width="2"/>
+  <rect x="76" y="102" width="129" height="40" rx="4" fill="#242018"/>
+  <text x="140.5" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#EDE4D2" text-anchor="middle">AI与办公</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#33526B" text-anchor="end">#614</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#242018">开发者使用 GitHub、Docker</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#242018">与 npm：镜像加速与代理…</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#33526B"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#605849">AI与办公 · 实用整理 · jichangtizi.pro</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#605849">BLOG · 2026-11-19 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#D5C7AC" stroke="#C0B193" stroke-width="1.5"/><polygon points="979.9,374.3 944.6,371.5 936.3,337.1 966.5,318.6 993.4,341.6" fill="#33526B" stroke="#33526B" stroke-width="3" opacity="0.88"/><polygon points="931.3,434.7 946.0,381.1 999.7,367.0 1038.8,406.5 1024.1,460.2 970.4,474.2" fill="none" stroke="#C8431A" stroke-width="3" opacity="0.48"/><polygon points="1085.1,400.1 1064.6,404.6 1048.4,391.4 1048.6,370.5 1065.1,357.6 1085.4,362.4 1094.3,381.4" fill="#242018" stroke="#242018" stroke-width="3" opacity="0.68"/><polygon points="871.7,231.6 897.3,174.1 959.8,180.6 973.0,242.1 918.5,273.7" fill="none" stroke="#33526B" stroke-width="3" opacity="0.55"/><polygon points="1055.9,273.5 1026.6,263.3 1020.7,232.9 1044.2,212.6 1073.5,222.7 1079.4,253.2" fill="#C8431A" stroke="#C8431A" stroke-width="3" opacity="0.73"/><polygon points="941.2,282.7 918.7,303.6 888.3,299.1 872.9,272.5 884.1,243.8 913.5,234.8 938.9,252.1" fill="none" stroke="#242018" stroke-width="3" opacity="0.82"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="萤火虫 Firefly vs 飞V：10 元以下轻量与备用方案对比">
+  <defs>
+    <linearGradient id="g-1301543414" x1="0.14" y1="0" x2="1" y2="0.81">
+      <stop offset="0%" stop-color="#2E3422"/>
+      <stop offset="100%" stop-color="#404830"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1301543414)"/>
+  
+  <rect x="0" y="0" width="1200" height="12" fill="#E69F4E"/>
+  <rect x="64" y="108" width="410" height="455" rx="12" fill="#38402A" stroke="#505A3D" stroke-width="1.5"/><path d="M76 199.0 L76 179.9 L94 201.8 L112 222.9 L130 236.4 L148 237.9 L166 227.1 L184 207.3 L202 184.9 L220 167.0 L238 159.2 L256 164.1 L274 180.1 L292 202.2 L310 223.2 L328 236.5 L346 237.9 L364 226.9 L382 207.0 L400 184.6 L418 166.8 L436 159.2 L454 164.3" fill="none" stroke="#F4F3EC" stroke-width="5.5" stroke-linecap="round" opacity="0.35"/><path d="M76 248.3 L76 242.4 L94 254.5 L112 265.0 L130 271.5 L148 272.3 L166 267.2 L184 257.5 L202 245.5 L220 234.3 L238 226.4 L256 223.9 L274 227.4 L292 236.0 L310 247.6 L328 259.3 L346 268.4 L364 272.6 L382 270.8 L400 263.5 L418 252.5 L436 240.5 L454 230.3" fill="none" stroke="#F4F3EC" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/><path d="M76 297.6 L76 279.0 L94 293.4 L112 308.8 L130 321.4 L148 328.1 L166 327.1 L184 318.8 L202 305.1 L220 289.6 L238 276.1 L256 267.9 L274 267.2 L292 274.0 L310 286.7 L328 302.2 L346 316.5 L364 326.1 L382 328.5 L400 323.3 L418 311.6 L436 296.4 L454 281.5" fill="none" stroke="#F4F3EC" stroke-width="4.5" stroke-linecap="round" opacity="0.55"/><path d="M76 346.9 L76 382.8 L94 384.5 L112 382.7 L130 377.6 L148 369.7 L166 359.8 L184 348.7 L202 337.4 L220 327.0 L238 318.4 L256 312.4 L274 309.5 L292 310.0 L310 313.9 L328 320.8 L346 330.1 L364 340.9 L382 352.3 L400 363.1 L418 372.5 L436 379.5 L454 383.6" fill="none" stroke="#A8D08D" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/><path d="M76 396.2 L76 401.4 L94 395.5 L112 389.7 L130 384.7 L148 381.2 L166 379.6 L184 380.2 L202 382.8 L220 387.1 L238 392.7 L256 398.6 L274 404.3 L292 408.9 L310 411.9 L328 412.8 L346 411.6 L364 408.4 L382 403.6 L400 397.9 L418 391.9 L436 386.5 L454 382.3" fill="none" stroke="#F4F3EC" stroke-width="2.1" stroke-linecap="round" opacity="0.75"/><path d="M76 445.5 L76 443.8 L94 426.8 L112 414.3 L130 409.2 L148 412.9 L166 424.3 L184 440.8 L202 458.4 L220 472.9 L238 480.9 L256 480.3 L274 471.4 L292 456.3 L310 438.6 L328 422.5 L346 411.9 L364 409.4 L382 415.5 L400 428.8 L418 446.0 L436 463.2 L454 476.1" fill="none" stroke="#E69F4E" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+  <rect x="530" y="128" width="110" height="40" rx="20" fill="#A8D08D"/>
+  <text x="585" y="155" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#2E3422" text-anchor="middle">品牌对比</text>
+  <text x="658" y="155" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#AEB39E">BLOG · 2026-11-05</text>
+  <text x="530" y="288" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#F4F3EC">萤火虫 Firefly vs 飞V：10</text>
+  <text x="530" y="350" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#F4F3EC">元以下轻量与备用方案对比</text>
+  <line x1="530" y1="436" x2="1120" y2="436" stroke="#505A3D" stroke-width="2"/>
+  <text x="530" y="484" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#AEB39E">品牌对比 · 实用整理 · jichangtizi.pro</text>
+  <text x="1120" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#AEB39E" text-anchor="end">JICHANGTIZI.PRO · #414</text>
+</svg>

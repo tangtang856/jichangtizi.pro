@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="订阅配置本地备份与跨设备快速迁移完整步骤">
+  <defs>
+    <linearGradient id="g-3038663018" x1="0.16" y1="0" x2="1" y2="0.85">
+      <stop offset="0%" stop-color="#16352E"/>
+      <stop offset="100%" stop-color="#214E43"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-3038663018)"/>
+  
+  <rect x="52" y="46" width="1096" height="318" rx="12" fill="#1F473E" stroke="#32665A" stroke-width="1.5"/><circle cx="600" cy="205" r="33.4" fill="none" stroke="#32665A" stroke-width="1.4"/><circle cx="600" cy="205" r="66.8" fill="none" stroke="#32665A" stroke-width="1.4"/><circle cx="600" cy="205" r="100.2" fill="none" stroke="#32665A" stroke-width="1.4"/><circle cx="600" cy="205" r="133.6" fill="none" stroke="#32665A" stroke-width="1.4"/><path d="M575.2 150.9 A59.5 59.5 0 0 1 616.8 148.0" fill="none" stroke="#E8B04A" stroke-width="10.1" stroke-linecap="round" opacity="0.82"/><path d="M504.7 208.9 A95.3 95.3 0 0 1 536.0 134.3" fill="none" stroke="#6FD1AE" stroke-width="8.0" stroke-linecap="round" opacity="0.82"/><path d="M641.5 139.3 A77.7 77.7 0 0 1 677.0 215.2" fill="none" stroke="#F2F6F4" stroke-width="7.5" stroke-linecap="round" opacity="0.82"/><path d="M619.1 329.8 A126.3 126.3 0 0 1 548.8 320.4" fill="none" stroke="#6FD1AE" stroke-width="11.2" stroke-linecap="round" opacity="0.82"/><path d="M502.8 161.3 A106.5 106.5 0 0 1 595.1 98.6" fill="none" stroke="#F2F6F4" stroke-width="6.2" stroke-linecap="round" opacity="0.82"/><circle cx="600" cy="205" r="10" fill="#E8B04A"/>
+  <rect x="72" y="388" width="148" height="34" rx="4" fill="#E8B04A"/>
+  <text x="146" y="412" font-family="'Microsoft YaHei UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">跨平台与进阶</text>
+  <text x="238" y="412" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#9EBDB5">GUIDE · 入门 · #318</text>
+  <text x="72" y="472" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#F2F6F4">订阅配置本地备份与跨设备快速迁移完</text>
+  <text x="72" y="528" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#F2F6F4">整步骤</text>
+  <text x="1128" y="616" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" fill="#9EBDB5" text-anchor="end">分步教程 · 跨平台与进阶 · 约 6 分钟</text>
+</svg>

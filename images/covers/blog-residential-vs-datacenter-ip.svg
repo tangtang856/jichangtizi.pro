@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="住宅 IP 与机房 IP 对比：日常上网有必要追求住宅出口吗">
+  <defs>
+    <linearGradient id="g-302222598" x1="0.35" y1="0" x2="1" y2="0.70">
+      <stop offset="0%" stop-color="#2B2030"/>
+      <stop offset="100%" stop-color="#3D2E45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-302222598)"/>
+  
+  <rect x="52" y="46" width="1096" height="318" rx="12" fill="#36283D" stroke="#513D5B" stroke-width="1.5"/><clipPath id="cl-4348778"><rect x="52" y="46" width="1096" height="318" rx="12"/></clipPath><g clip-path="url(#cl-4348778)"><polygon points="-6.715853902511299,384 16.756676386576146,384 110.03482995787635,26 86.56229966878891,26" fill="#EE8C62" opacity="0.30"/><polygon points="211.26608642516658,384 248.7985659595579,384 353.38896517828107,26 315.85648564388976,26" fill="#E8C56E" opacity="0.42"/><polygon points="409.2018820308149,384 455.9907775237225,384 575.0425636982545,26 528.2536682053469,26" fill="#F6F1F7" opacity="0.51"/><polygon points="624.6416761022992,384 647.0559860146604,384 751.9305579233915,26 729.5162480110303,26" fill="#EE8C62" opacity="0.88"/><polygon points="832.8810274223797,384 852.4092983622104,384 922.476865216624,26 902.9485942767933,26" fill="#E8C56E" opacity="0.85"/><polygon points="1024.6761592589319,384 1042.7279162183404,384 1098.501340126153,26 1080.4495831667446,26" fill="#F6F1F7" opacity="0.34"/></g>
+  <rect x="72" y="388" width="110" height="34" rx="4" fill="#EE8C62"/>
+  <text x="127" y="412" font-family="'Microsoft YaHei UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">线路架构</text>
+  <text x="200" y="412" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#B6A6BC">BLOG · 2026-10-15 · #898</text>
+  <text x="72" y="472" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#F6F1F7">住宅 IP 与机房 IP 对比：日常上网有</text>
+  <text x="72" y="528" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#F6F1F7">必要追求住宅出口吗</text>
+  <text x="1128" y="616" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" fill="#B6A6BC" text-anchor="end">线路架构 · 实用整理 · jichangtizi.pro</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="换新手机或重装电脑时，如何 5 分钟迁移全部客户端配置">
+  <defs>
+    <linearGradient id="g-3079967465" x1="0.24" y1="0" x2="1" y2="0.66">
+      <stop offset="0%" stop-color="#EDE4D2"/>
+      <stop offset="100%" stop-color="#DFD2B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-3079967465)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#C0B193" stroke-width="2"/>
+  <rect x="76" y="102" width="110" height="40" rx="4" fill="#242018"/>
+  <text x="131" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#EDE4D2" text-anchor="middle">维护指南</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#33526B" text-anchor="end">#165</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#242018">换新手机或重装电脑时，如</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#242018">何 5 分钟迁移全部客户端…</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#33526B"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#605849">维护指南 · 实用整理 · jichangtizi.pro</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#605849">BLOG · 2026-10-05 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#D5C7AC" stroke="#C0B193" stroke-width="1.5"/><line x1="778" y1="198.0" x2="1106" y2="198.0" stroke="#C0B193" stroke-dasharray="4 4"/><line x1="778" y1="304.7" x2="1106" y2="304.7" stroke="#C0B193" stroke-dasharray="4 4"/><line x1="778" y1="411.3" x2="1106" y2="411.3" stroke="#C0B193" stroke-dasharray="4 4"/><line x1="778" y1="518.0" x2="1106" y2="518.0" stroke="#C0B193" stroke-dasharray="4 4"/><rect x="785.0" y="449.7" width="39.7" height="80.3" rx="3" fill="#C8431A" opacity="0.86"/><rect x="830.7" y="273.4" width="39.7" height="256.6" rx="3" fill="#33526B" opacity="0.91"/><rect x="876.4" y="480.2" width="39.7" height="49.8" rx="3" fill="#242018" opacity="0.97"/><rect x="922.1" y="318.5" width="39.7" height="211.5" rx="3" fill="#C8431A" opacity="0.94"/><rect x="967.9" y="371.6" width="39.7" height="158.4" rx="3" fill="#33526B" opacity="0.81"/><rect x="1013.6" y="334.6" width="39.7" height="195.4" rx="3" fill="#242018" opacity="0.67"/><rect x="1059.3" y="469.6" width="39.7" height="60.4" rx="3" fill="#C8431A" opacity="0.88"/>
+</svg>

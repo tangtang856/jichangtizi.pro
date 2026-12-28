@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="ChatGPT 提示地区不支持或 Access Denied 怎么办？排查思路">
+  <defs>
+    <linearGradient id="g-2469184246" x1="0.28" y1="0" x2="1" y2="0.72">
+      <stop offset="0%" stop-color="#E6EBF0"/>
+      <stop offset="100%" stop-color="#D4DCE5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-2469184246)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#B4C1CE" stroke-width="2"/>
+  <rect x="76" y="102" width="129" height="40" rx="4" fill="#17212B"/>
+  <text x="140.5" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#E6EBF0" text-anchor="middle">AI与办公</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#2E4E6E" text-anchor="end">#146</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#17212B">ChatGPT 提示地区不支持或</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#17212B">Access Denied 怎么办？…</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#2E4E6E"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#4F5D6B">AI与办公 · 实用整理 · jichangtizi.pro</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#4F5D6B">BLOG · 2026-11-15 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#CBD5DF" stroke="#B4C1CE" stroke-width="1.5"/><path d="M770 240.4 L770 281.5 L788 279.1 L806 272.3 L824 261.9 L842 249.2 L860 235.4 L878 222.2 L896 211.1 L914 203.2 L932 199.5 L950 200.4 L968 205.7 L986 214.9 L1004 227.0 L1022 240.6 L1040 254.1 L1058 266.1 L1076 275.3 L1094 280.5 L1112 281.3" fill="none" stroke="#17212B" stroke-width="3.7" stroke-linecap="round" opacity="0.35"/><path d="M770 276.8 L770 278.4 L788 287.9 L806 294.5 L824 296.6 L842 293.6 L860 286.4 L878 276.7 L896 267.0 L914 259.8 L932 257.0 L950 259.2 L968 266.0 L986 275.5 L1004 285.3 L1022 293.0 L1040 296.5 L1058 295.0 L1076 288.8 L1094 279.6 L1112 269.7" fill="none" stroke="#17212B" stroke-width="5.5" stroke-linecap="round" opacity="0.44"/><path d="M770 313.2 L770 284.1 L788 291.6 L806 306.8 L824 324.3 L842 337.8 L860 342.6 L878 337.0 L896 323.0 L914 305.5 L932 290.7 L950 283.9 L968 287.5 L986 300.1 L1004 317.5 L1022 333.3 L1040 342.0 L1058 340.5 L1076 329.3 L1094 312.5 L1112 295.9" fill="none" stroke="#17212B" stroke-width="3.1" stroke-linecap="round" opacity="0.52"/><path d="M770 349.6 L770 342.4 L788 353.4 L806 363.8 L824 371.5 L842 375.3 L860 374.4 L878 368.9 L896 359.9 L914 349.1 L932 338.3 L950 329.6 L968 324.5 L986 324.1 L1004 328.3 L1022 336.3 L1040 346.8 L1058 357.8 L1076 367.3 L1094 373.6 L1112 375.5" fill="none" stroke="#C8431A" stroke-width="4.2" stroke-linecap="round" opacity="0.61"/><path d="M770 386.0 L770 418.1 L788 409.4 L806 393.2 L824 374.6 L842 359.8 L860 353.4 L878 357.5 L896 370.8 L914 389.1 L932 406.3 L950 417.0 L968 417.7 L986 408.1 L1004 391.5 L1022 373.0 L1040 358.8 L1058 353.3 L1076 358.4 L1094 372.4 L1112 390.8" fill="none" stroke="#17212B" stroke-width="3.8" stroke-linecap="round" opacity="0.69"/><path d="M770 422.4 L770 426.5 L788 441.7 L806 449.7 L824 447.6 L842 436.2 L860 419.6 L878 404.1 L896 395.3 L914 396.6 L932 407.5 L950 423.9 L968 439.7 L986 449.1 L1004 448.6 L1022 438.4 L1040 422.2 L1058 406.1 L1076 396.1 L1094 395.8 L1112 405.4" fill="none" stroke="#17212B" stroke-width="4.8" stroke-linecap="round" opacity="0.78"/><path d="M770 458.8 L770 492.1 L788 494.1 L806 488.5 L824 476.6 L842 461.0 L860 444.8 L878 431.7 L896 424.3 L914 424.2 L932 431.5 L950 444.6 L968 460.7 L986 476.4 L1004 488.4 L1022 494.0 L1040 492.2 L1058 483.3 L1076 469.1 L1094 452.8 L1112 437.7" fill="none" stroke="#2E4E6E" stroke-width="3.1" stroke-linecap="round" opacity="0.86"/>
+</svg>

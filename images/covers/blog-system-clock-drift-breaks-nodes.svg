@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="为什么电脑时间差 2 分钟就会导致节点全红？NTP 同步教程">
+  <defs>
+    <linearGradient id="g-1418529071" x1="0.23" y1="0" x2="1" y2="0.66">
+      <stop offset="0%" stop-color="#2B2030"/>
+      <stop offset="100%" stop-color="#3D2E45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1418529071)"/>
+  
+  <rect x="52" y="46" width="1096" height="318" rx="12" fill="#36283D" stroke="#513D5B" stroke-width="1.5"/><clipPath id="cl-5695164"><rect x="52" y="46" width="1096" height="318" rx="12"/></clipPath><g clip-path="url(#cl-5695164)"><polygon points="-0.903062588069588,384 43.87492573307827,384 166.44467556336895,26 121.66668724222109,26" fill="#EE8C62" opacity="0.69"/><polygon points="162.21165115432814,384 213.81762235192582,384 332.62924269307405,26 281.02327149547637,26" fill="#E8C56E" opacity="0.68"/><polygon points="304.31608659913763,384 345.7957463385537,384 471.04753107065335,26 429.56787133123726,26" fill="#F6F1F7" opacity="0.62"/><polygon points="460.1111531094648,384 511.04548749141395,384 608.6751993848011,26 557.7408650028519,26" fill="#EE8C62" opacity="0.68"/><polygon points="623.043057044968,384 641.8293099207804,384 705.1086504184641,26 686.3223975426517,26" fill="#E8C56E" opacity="0.62"/><polygon points="781.6779721085913,384 826.4899856802076,384 954.8241415638477,26 910.0121279922314,26" fill="#F6F1F7" opacity="0.56"/><polygon points="923.0834209546447,384 970.2722056754865,384 1028.0924003371038,26 980.903615616262,26" fill="#EE8C62" opacity="0.85"/><polygon points="1085.4594154800288,384 1127.6236239164136,384 1247.7668081475422,26 1205.6025997111574,26" fill="#E8C56E" opacity="0.38"/></g>
+  <rect x="72" y="388" width="110" height="34" rx="4" fill="#EE8C62"/>
+  <text x="127" y="412" font-family="'Microsoft YaHei UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">故障排查</text>
+  <text x="200" y="412" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#B6A6BC">BLOG · 2026-12-13 · #471</text>
+  <text x="72" y="472" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#F6F1F7">为什么电脑时间差 2 分钟就会导致节</text>
+  <text x="72" y="528" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#F6F1F7">点全红？NTP 同步教程</text>
+  <text x="1128" y="616" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" fill="#B6A6BC" text-anchor="end">故障排查 · 实用整理 · jichangtizi.pro</text>
+</svg>

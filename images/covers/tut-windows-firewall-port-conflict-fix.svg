@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Windows 端口占用与防火墙拦截导致无法联网排查教程">
+  <defs>
+    <linearGradient id="g-1308718837" x1="0.05" y1="0" x2="1" y2="0.96">
+      <stop offset="0%" stop-color="#EDE4D2"/>
+      <stop offset="100%" stop-color="#DFD2B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1308718837)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#C0B193" stroke-width="2"/>
+  <rect x="76" y="102" width="167" height="40" rx="4" fill="#242018"/>
+  <text x="159.5" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#EDE4D2" text-anchor="middle">Windows</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#33526B" text-anchor="end">#137</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#242018">Windows 端口占用与防火墙</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#242018">拦截导致无法联网排查教程</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#33526B"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#605849">分步教程 · Windows · 约 10 分钟</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#605849">GUIDE · 进阶 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#D5C7AC" stroke="#C0B193" stroke-width="1.5"/><clipPath id="cl-1042149"><rect x="758" y="162" width="368" height="392" rx="12"/></clipPath><g clip-path="url(#cl-1042149)"><polygon points="711.2197163328528,574 751.812452878803,574 811.5753046842292,142 770.982568138279,142" fill="#33526B" opacity="0.30"/><polygon points="766.1820641737431,574 804.216558733955,574 869.484548737295,142 831.4500541770831,142" fill="#C8431A" opacity="0.82"/><polygon points="833.8799535236321,574 883.2580564194359,574 975.7167686708272,142 926.3386657750234,142" fill="#242018" opacity="0.31"/><polygon points="894.1469987910241,574 945.5891555775888,574 1080.0442583411932,142 1028.6021015546285,142" fill="#33526B" opacity="0.78"/><polygon points="967.7860376825556,574 997.4088879516348,574 1100.0620080023073,142 1070.439157733228,142" fill="#C8431A" opacity="0.62"/><polygon points="1031.0390229751356,574 1053.7297254884616,574 1170.2396394070238,142 1147.5489368936978,142" fill="#242018" opacity="0.35"/><polygon points="1080.0612662546337,574 1126.2974455039948,574 1255.163763307035,142 1208.9275840576738,142" fill="#33526B" opacity="0.65"/><polygon points="1158.5887847328559,574 1188.2880457113497,574 1303.1676795468666,142 1273.4684185683727,142" fill="#C8431A" opacity="0.48"/></g>
+</svg>

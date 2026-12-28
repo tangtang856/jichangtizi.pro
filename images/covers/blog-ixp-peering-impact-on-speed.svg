@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="香港与新加坡节点为什么常更快？海缆与 IXP 交换中心常识">
+  <defs>
+    <linearGradient id="g-1227468406" x1="0.32" y1="0" x2="1" y2="0.62">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="100%" stop-color="#E9E1CF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1227468406)"/>
+  
+  <rect x="0" y="0" width="1200" height="12" fill="#C8431A"/>
+  <rect x="64" y="108" width="410" height="455" rx="12" fill="#E5DCC8" stroke="#CBBFA6" stroke-width="1.5"/><polygon points="99.2,474.0 128.0,416.0 192.1,425.6 202.8,489.4 145.4,519.4" fill="#C8431A" stroke="#C8431A" stroke-width="3" opacity="0.54"/><polygon points="138.8,195.3 137.4,173.1 155.9,160.7 176.0,170.5 177.4,192.8 158.8,205.2" fill="none" stroke="#255E4B" stroke-width="3" opacity="0.36"/><polygon points="113.1,226.0 110.4,192.3 135.1,169.2 168.5,174.1 185.5,203.2 173.4,234.8 141.1,244.9" fill="#1B1E24" stroke="#1B1E24" stroke-width="3" opacity="0.73"/><polygon points="292.7,299.4 271.8,257.4 305.3,224.5 346.9,246.2 339.2,292.5" fill="none" stroke="#C8431A" stroke-width="3" opacity="0.67"/><polygon points="238.3,295.2 228.4,275.4 240.5,256.8 262.7,258.1 272.6,278.0 260.4,296.5" fill="#255E4B" stroke="#255E4B" stroke-width="3" opacity="0.57"/><polygon points="286.0,472.6 292.2,441.5 320.5,426.9 349.4,439.9 357.3,470.7 338.2,496.0 306.5,496.9" fill="none" stroke="#1B1E24" stroke-width="3" opacity="0.38"/><polygon points="278.4,376.3 240.7,412.1 195.0,387.3 204.4,336.1 256.0,329.3" fill="#C8431A" stroke="#C8431A" stroke-width="3" opacity="0.48"/><polygon points="343.1,373.9 295.3,350.2 291.9,297.0 336.3,267.5 384.1,291.2 387.5,344.4" fill="none" stroke="#255E4B" stroke-width="3" opacity="0.89"/><polygon points="298.6,253.6 273.2,248.4 261.5,225.3 272.3,201.7 297.4,195.5 318.0,211.2 318.5,237.1" fill="#1B1E24" stroke="#1B1E24" stroke-width="3" opacity="0.37"/>
+  <rect x="530" y="128" width="110" height="40" rx="20" fill="#255E4B"/>
+  <text x="585" y="155" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#F7F3EA" text-anchor="middle">线路架构</text>
+  <text x="658" y="155" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#575B63">BLOG · 2026-10-20</text>
+  <text x="530" y="288" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#1B1E24">香港与新加坡节点为什么常</text>
+  <text x="530" y="350" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#1B1E24">更快？海缆与 IXP 交换中…</text>
+  <line x1="530" y1="436" x2="1120" y2="436" stroke="#CBBFA6" stroke-width="2"/>
+  <text x="530" y="484" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#575B63">线路架构 · 实用整理 · jichangtizi.pro</text>
+  <text x="1120" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#575B63" text-anchor="end">JICHANGTIZI.PRO · #806</text>
+</svg>

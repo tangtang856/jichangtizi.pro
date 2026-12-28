@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="GeoIP 与 GeoSite 数据库过期会怎样？定期更新分流库的意义">
+  <defs>
+    <linearGradient id="g-2953041698" x1="0.35" y1="0" x2="1" y2="0.69">
+      <stop offset="0%" stop-color="#16352E"/>
+      <stop offset="100%" stop-color="#214E43"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-2953041698)"/>
+  
+  <rect x="52" y="46" width="1096" height="318" rx="12" fill="#1F473E" stroke="#32665A" stroke-width="1.5"/><clipPath id="cl-7453652"><rect x="52" y="46" width="1096" height="318" rx="12"/></clipPath><g clip-path="url(#cl-7453652)"><polygon points="-0.4462793795391917,384 42.72458829032257,384 162.84808950778097,26 119.6772218379192,26" fill="#E8B04A" opacity="0.87"/><polygon points="213.15661680232733,384 231.20696326950565,384 329.4617491378449,26 311.4114026706666,26" fill="#6FD1AE" opacity="0.47"/><polygon points="412.1929633896798,384 430.9846147070639,384 502.14861592650414,26 483.35696460912004,26" fill="#F2F6F4" opacity="0.41"/><polygon points="613.111046446953,384 657.6579499938525,384 705.1549680875614,26 660.6080645406619,26" fill="#E8B04A" opacity="0.57"/><polygon points="826.5239974460565,384 855.5690086842515,384 912.5481706834398,26 883.5031594452448,26" fill="#6FD1AE" opacity="0.90"/><polygon points="1036.3760543242097,384 1079.7858947808854,384 1186.0209177611396,26 1142.6110773044638,26" fill="#F2F6F4" opacity="0.88"/></g>
+  <rect x="72" y="388" width="129" height="34" rx="4" fill="#E8B04A"/>
+  <text x="136.5" y="412" font-family="'Microsoft YaHei UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">客户端进阶</text>
+  <text x="219" y="412" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#9EBDB5">BLOG · 2026-10-01 · #498</text>
+  <text x="72" y="472" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#F2F6F4">GeoIP 与 GeoSite 数据库过期会怎样</text>
+  <text x="72" y="528" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#F2F6F4">？定期更新分流库的意义</text>
+  <text x="1128" y="616" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" fill="#9EBDB5" text-anchor="end">客户端进阶 · 实用整理 · jichangtizi.pro</text>
+</svg>

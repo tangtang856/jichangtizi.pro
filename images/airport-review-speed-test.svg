@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="机场节点速度与晚高峰稳定性测评示意图">
+  <rect width="1200" height="675" fill="#F5F2EB"/>
+  <rect x="110" y="95" width="980" height="460" rx="22" fill="#FFFFFF" stroke="#CFC6B3" stroke-width="2"/>
+  <!-- Axes -->
+  <line x1="190" y1="470" x2="1010" y2="470" stroke="#7A766D" stroke-width="2"/>
+  <line x1="190" y1="165" x2="190" y2="470" stroke="#7A766D" stroke-width="2"/>
+  <!-- Horizontal grid lines -->
+  <line x1="190" y1="395" x2="1010" y2="395" stroke="#EDE9DF" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <line x1="190" y1="320" x2="1010" y2="320" stroke="#EDE9DF" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <line x1="190" y1="245" x2="1010" y2="245" stroke="#EDE9DF" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <!-- Peak highlight zone -->
+  <rect x="650" y="165" width="210" height="305" fill="#FBEDD0" opacity="0.45"/>
+  <text x="755" y="192" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#8A5400" text-anchor="middle">晚高峰观测段</text>
+
+  <!-- Area curve -->
+  <path d="M190 360 C270 300, 340 245, 420 265 C500 285, 570 255, 650 285 C720 310, 790 295, 860 270 C920 248, 965 235, 1010 250 L1010 470 L190 470 Z" fill="#C8431A" opacity="0.1"/>
+  <path d="M190 360 C270 300, 340 245, 420 265 C500 285, 570 255, 650 285 C720 310, 790 295, 860 270 C920 248, 965 235, 1010 250" fill="none" stroke="#C8431A" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Secondary latency line -->
+  <path d="M190 415 C270 400, 340 390, 420 398 C500 406, 570 388, 650 375 C720 362, 790 382, 860 392 C920 398, 965 390, 1010 385" fill="none" stroke="#C87A00" stroke-width="3" stroke-dasharray="9 6" stroke-linecap="round"/>
+
+  <!-- Data points -->
+  <circle cx="420" cy="265" r="7" fill="#FFFFFF" stroke="#C8431A" stroke-width="3.5"/>
+  <circle cx="650" cy="285" r="7" fill="#FFFFFF" stroke="#C8431A" stroke-width="3.5"/>
+  <circle cx="860" cy="270" r="7" fill="#FFFFFF" stroke="#C8431A" stroke-width="3.5"/>
+
+  <!-- Legend -->
+  <rect x="220" y="130" width="22" height="6" rx="3" fill="#C8431A"/>
+  <text x="252" y="138" font-family="system-ui, sans-serif" font-size="16" fill="#434750">吞吐表现趋势（示意）</text>
+  <rect x="445" y="130" width="22" height="6" rx="3" fill="#C87A00"/>
+  <text x="477" y="138" font-family="system-ui, sans-serif" font-size="16" fill="#434750">延迟波动区间（示意）</text>
+
+  <text x="600" y="616" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="600" fill="#1B1E24" text-anchor="middle">节点连接体验测评 · 分时段延迟、丢包与解锁兼容性</text>
+</svg>

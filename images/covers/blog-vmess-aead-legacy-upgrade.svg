@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="VMess 与 V2Ray 订阅还能用吗？AEAD 时代的配置注意点">
+  <defs>
+    <linearGradient id="g-1990547789" x1="0.38" y1="0" x2="1" y2="0.91">
+      <stop offset="0%" stop-color="#EDE4D2"/>
+      <stop offset="100%" stop-color="#DFD2B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1990547789)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#C0B193" stroke-width="2"/>
+  <rect x="76" y="102" width="110" height="40" rx="4" fill="#242018"/>
+  <text x="131" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#EDE4D2" text-anchor="middle">传输协议</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#33526B" text-anchor="end">#789</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#242018">VMess 与 V2Ray 订阅还能用</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#242018">吗？AEAD 时代的配置注意点</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#33526B"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#605849">传输协议 · 实用整理 · jichangtizi.pro</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#605849">BLOG · 2026-10-26 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#D5C7AC" stroke="#C0B193" stroke-width="1.5"/><path d="M770 240.4 L770 226.9 L788 235.2 L806 243.9 L824 252.3 L842 259.8 L860 265.7 L878 269.6 L896 271.2 L914 270.3 L932 267.0 L950 261.6 L968 254.5 L986 246.3 L1004 237.6 L1022 229.1 L1040 221.5 L1058 215.5 L1076 211.4 L1094 209.7 L1112 210.4" fill="none" stroke="#242018" stroke-width="3.2" stroke-linecap="round" opacity="0.35"/><path d="M770 304.1 L770 275.1 L788 267.4 L806 268.0 L824 276.7 L842 291.6 L860 309.3 L878 325.8 L896 337.5 L914 341.6 L932 337.2 L950 325.5 L968 308.9 L986 291.2 L1004 276.4 L1022 267.9 L1040 267.5 L1058 275.4 L1076 289.7 L1094 307.3 L1112 324.1" fill="none" stroke="#242018" stroke-width="2.6" stroke-linecap="round" opacity="0.50"/><path d="M770 367.8 L770 341.4 L788 350.8 L806 364.3 L824 378.7 L842 390.5 L860 396.7 L878 396.0 L896 388.4 L914 375.8 L932 361.3 L950 348.4 L968 340.1 L986 338.6 L1004 344.2 L1022 355.4 L1040 369.7 L1058 383.5 L1076 393.5 L1094 397.3 L1112 393.9" fill="none" stroke="#C8431A" stroke-width="3.4" stroke-linecap="round" opacity="0.65"/><path d="M770 431.5 L770 411.1 L788 396.9 L806 393.4 L824 401.5 L842 418.8 L860 440.0 L878 458.6 L896 468.8 L914 467.7 L932 455.5 L950 436.0 L968 415.0 L986 399.2 L1004 393.2 L1022 398.9 L1040 414.6 L1058 435.5 L1076 455.1 L1094 467.6 L1112 469.0" fill="none" stroke="#33526B" stroke-width="4.8" stroke-linecap="round" opacity="0.80"/>
+</svg>

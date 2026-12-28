@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Trojan 协议为什么长期流行？伪装形态与稳定性要点">
+  <defs>
+    <linearGradient id="g-377400073" x1="0.19" y1="0" x2="1" y2="0.88">
+      <stop offset="0%" stop-color="#E6EBF0"/>
+      <stop offset="100%" stop-color="#D4DCE5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-377400073)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#B4C1CE" stroke-width="2"/>
+  <rect x="76" y="102" width="110" height="40" rx="4" fill="#17212B"/>
+  <text x="131" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#E6EBF0" text-anchor="middle">传输协议</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#2E4E6E" text-anchor="end">#473</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#17212B">Trojan 协议为什么长期流行</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#17212B">？伪装形态与稳定性要点</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#2E4E6E"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#4F5D6B">传输协议 · 实用整理 · jichangtizi.pro</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#4F5D6B">BLOG · 2026-10-22 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#CBD5DF" stroke="#B4C1CE" stroke-width="1.5"/><line x1="778" y1="198.0" x2="1106" y2="198.0" stroke="#B4C1CE" stroke-dasharray="4 4"/><line x1="778" y1="304.7" x2="1106" y2="304.7" stroke="#B4C1CE" stroke-dasharray="4 4"/><line x1="778" y1="411.3" x2="1106" y2="411.3" stroke="#B4C1CE" stroke-dasharray="4 4"/><line x1="778" y1="518.0" x2="1106" y2="518.0" stroke="#B4C1CE" stroke-dasharray="4 4"/><rect x="785.0" y="268.4" width="39.7" height="261.6" rx="3" fill="#C8431A" opacity="0.62"/><rect x="830.7" y="458.3" width="39.7" height="71.7" rx="3" fill="#17212B" opacity="0.76"/><rect x="876.4" y="409.3" width="39.7" height="120.7" rx="3" fill="#2E4E6E" opacity="0.55"/><rect x="922.1" y="344.1" width="39.7" height="185.9" rx="3" fill="#C8431A" opacity="0.87"/><rect x="967.9" y="342.0" width="39.7" height="188.0" rx="3" fill="#2E4E6E" opacity="0.68"/><rect x="1013.6" y="196.3" width="39.7" height="333.7" rx="3" fill="#17212B" opacity="0.91"/><rect x="1059.3" y="428.6" width="39.7" height="101.4" rx="3" fill="#C8431A" opacity="0.63"/>
+</svg>

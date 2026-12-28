@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="出现这 5 个信号说明该换机场了：及时止损与迁移清单">
+  <defs>
+    <linearGradient id="g-2083136559" x1="0.17" y1="0" x2="1" y2="0.60">
+      <stop offset="0%" stop-color="#E6EBF0"/>
+      <stop offset="100%" stop-color="#D4DCE5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-2083136559)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#B4C1CE" stroke-width="2"/>
+  <rect x="76" y="102" width="110" height="40" rx="4" fill="#17212B"/>
+  <text x="131" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#E6EBF0" text-anchor="middle">方案选型</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#2E4E6E" text-anchor="end">#259</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#17212B">出现这 5 个信号说明该换机</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#17212B">场了：及时止损与迁移清单</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#2E4E6E"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#4F5D6B">方案选型 · 实用整理 · jichangtizi.pro</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#4F5D6B">BLOG · 2026-10-10 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#CBD5DF" stroke="#B4C1CE" stroke-width="1.5"/><polygon points="996.2,317.6 1014.4,284.5 1051.5,291.5 1056.3,329.0 1022.1,345.1" fill="#2E4E6E" stroke="#2E4E6E" stroke-width="3" opacity="0.41"/><polygon points="989.0,327.8 963.8,280.4 992.2,234.9 1045.9,236.7 1071.1,284.1 1042.6,329.6" fill="none" stroke="#C8431A" stroke-width="3" opacity="0.90"/><polygon points="932.7,346.7 911.5,355.3 891.6,344.1 888.0,321.5 903.3,304.6 926.1,306.1 939.2,324.8" fill="#17212B" stroke="#17212B" stroke-width="3" opacity="0.81"/><polygon points="762.8,328.2 789.4,268.3 854.6,275.1 868.2,339.2 811.5,372.0" fill="none" stroke="#2E4E6E" stroke-width="3" opacity="0.69"/><polygon points="858.9,498.3 833.3,465.6 848.9,427.1 890.1,421.3 915.6,454.0 900.0,492.6" fill="#C8431A" stroke="#C8431A" stroke-width="3" opacity="0.86"/><polygon points="986.1,426.2 952.9,456.9 908.1,450.0 885.6,410.8 902.2,368.7 945.5,355.5 982.8,381.0" fill="none" stroke="#17212B" stroke-width="3" opacity="0.77"/><polygon points="852.2,281.3 827.3,244.7 854.5,209.7 896.2,224.7 894.7,269.0" fill="#2E4E6E" stroke="#2E4E6E" stroke-width="3" opacity="0.53"/><polygon points="943.5,352.7 928.5,366.2 909.3,359.9 905.1,340.2 920.1,326.7 939.3,332.9" fill="none" stroke="#C8431A" stroke-width="3" opacity="0.55"/>
+</svg>

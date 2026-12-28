@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="TUIC v5 协议简介：0-RTT 握手与多路复用的优缺点">
+  <defs>
+    <linearGradient id="g-1141829667" x1="0.18" y1="0" x2="1" y2="0.60">
+      <stop offset="0%" stop-color="#24333F"/>
+      <stop offset="100%" stop-color="#314656"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1141829667)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#F2B14C"/>
+  <rect x="72" y="108" width="110" height="40" rx="4" fill="#F2B14C"/>
+  <text x="127" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">传输协议</text>
+  <text x="200" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9EB1BF">BLOG · 2026-10-25</text>
+  <text x="72" y="280" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F0F4F7">TUIC v5 协议简介：0-RTT</text>
+  <text x="72" y="342" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F0F4F7">握手与多路复用的优缺点</text>
+  <rect x="72" y="425" width="84" height="6" fill="#E36B44"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#9EB1BF">传输协议 · 实用整理 · jichangtizi.pro</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9EB1BF">jichangtizi.pro · #667</text>
+  <rect x="760" y="120" width="372" height="410" rx="12" fill="#2B3E4D" stroke="#42596B" stroke-width="1.5"/><clipPath id="cl-9035896"><rect x="760" y="120" width="372" height="410" rx="12"/></clipPath><g clip-path="url(#cl-9035896)"><polygon points="717.3439709399827,550 737.3258731202222,550 804.2233617617749,100 784.2414595815353,100" fill="#F2B14C" opacity="0.68"/><polygon points="812.3519788897596,550 862.8704017285257,550 976.4318414801731,100 925.913418641407,100" fill="#E36B44" opacity="0.68"/><polygon points="918.972497018706,550 957.0050763866864,550 1089.8643104049377,100 1051.8317310369573,100" fill="#F0F4F7" opacity="0.73"/><polygon points="1009.6635372520425,550 1029.3016388759017,550 1163.9491949978285,100 1144.3110933739692,100" fill="#F2B14C" opacity="0.71"/><polygon points="1123.96266285507,550 1162.896135786455,550 1256.778043668624,100 1217.8445707372389,100" fill="#E36B44" opacity="0.73"/></g>
+</svg>

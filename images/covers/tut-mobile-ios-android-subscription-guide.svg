@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="iOS 与 Android 手机端订阅更新与省电设置指南">
+  <defs>
+    <linearGradient id="g-1842413803" x1="0.24" y1="0" x2="1" y2="0.98">
+      <stop offset="0%" stop-color="#E6EBF0"/>
+      <stop offset="100%" stop-color="#D4DCE5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1842413803)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#B4C1CE" stroke-width="2"/>
+  <rect x="76" y="102" width="281" height="40" rx="4" fill="#17212B"/>
+  <text x="216.5" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#E6EBF0" text-anchor="middle">iOS / Android</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#2E4E6E" text-anchor="end">#503</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#17212B">iOS 与 Android 手机端订阅</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#17212B">更新与省电设置指南</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#2E4E6E"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#4F5D6B">分步教程 · iOS / Android · 约 8 分钟</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#4F5D6B">GUIDE · 入门 · jichangtizi.pro</text>
+  <g transform="rotate(-12.0 942 358)">
+          <rect x="793.6" y="192.7" width="296" height="328" rx="10" fill="#2E4E6E" stroke="#B4C1CE" stroke-width="1.5" opacity="0.68"/>
+          
+        </g><g transform="rotate(-7.0 942 358)">
+          <rect x="787.2" y="200.5" width="296" height="328" rx="10" fill="#C8431A" stroke="#B4C1CE" stroke-width="1.5" opacity="0.78"/>
+          
+        </g><g transform="rotate(7.6 942 358)">
+          <rect x="789.1" y="199.1" width="296" height="328" rx="10" fill="#CBD5DF" stroke="#B4C1CE" stroke-width="1.5" opacity="0.88"/>
+          
+        </g><g transform="rotate(14.4 942 358)">
+          <rect x="805.6" y="187.8" width="296" height="328" rx="10" fill="#E6EBF0" stroke="#2E4E6E" stroke-width="3" opacity="0.98"/>
+          <rect x="831.5569608034566" y="219.75381376966834" width="122" height="12" rx="3" fill="#2E4E6E"/>
+          <rect x="831.5569608034566" y="249.75381376966834" width="181.34286638116464" height="9" rx="3" fill="#17212B" opacity="0.7"/>
+          <rect x="831.5569608034566" y="271.75381376966834" width="148.28913510181013" height="9" rx="3" fill="#4F5D6B" opacity="0.6"/>
+          <rect x="831.5569608034566" y="293.75381376966834" width="161.37454200768843" height="9" rx="3" fill="#4F5D6B" opacity="0.5"/>
+        </g>
+</svg>

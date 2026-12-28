@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Shadowsocks-2022 相比旧版 SS 升级了什么？兼容性说明">
+  <defs>
+    <linearGradient id="g-4274811103" x1="0.38" y1="0" x2="1" y2="0.99">
+      <stop offset="0%" stop-color="#1B1E24"/>
+      <stop offset="100%" stop-color="#2B313C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-4274811103)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#E36238"/>
+  <rect x="72" y="108" width="110" height="40" rx="4" fill="#E36238"/>
+  <text x="127" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">传输协议</text>
+  <text x="200" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#A7ADB8">BLOG · 2026-10-21</text>
+  <text x="72" y="280" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F5F2EB">Shadowsocks-2022 相比旧版</text>
+  <text x="72" y="342" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F5F2EB">SS 升级了什么？兼容性…</text>
+  <rect x="72" y="425" width="84" height="6" fill="#F2B84B"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#A7ADB8">传输协议 · 实用整理 · jichangtizi.pro</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#A7ADB8">jichangtizi.pro · #203</text>
+  <g transform="rotate(-15.2 946 325)">
+          <rect x="791.0" y="146.8" width="300" height="346" rx="10" fill="#E36238" stroke="#3F4756" stroke-width="1.5" opacity="0.68"/>
+          
+        </g><g transform="rotate(-6.8 946 325)">
+          <rect x="803.0" y="143.1" width="300" height="346" rx="10" fill="#F2B84B" stroke="#3F4756" stroke-width="1.5" opacity="0.78"/>
+          
+        </g><g transform="rotate(-0.8 946 325)">
+          <rect x="798.8" y="158.2" width="300" height="346" rx="10" fill="#282E38" stroke="#3F4756" stroke-width="1.5" opacity="0.88"/>
+          
+        </g><g transform="rotate(14.2 946 325)">
+          <rect x="803.6" y="163.7" width="300" height="346" rx="10" fill="#1B1E24" stroke="#E36238" stroke-width="3" opacity="0.98"/>
+          <rect x="829.550042251125" y="195.68880961835384" width="124" height="12" rx="3" fill="#E36238"/>
+          <rect x="829.550042251125" y="225.68880961835384" width="165.14826522022486" height="9" rx="3" fill="#F5F2EB" opacity="0.7"/>
+          <rect x="829.550042251125" y="247.68880961835384" width="146.72035827487707" height="9" rx="3" fill="#A7ADB8" opacity="0.6"/>
+          <rect x="829.550042251125" y="269.68880961835384" width="199.69774946682156" height="9" rx="3" fill="#A7ADB8" opacity="0.5"/>
+        </g>
+</svg>

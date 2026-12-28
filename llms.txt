@@ -1,0 +1,20 @@
+# 机场梯子指南 (jichangtizi.pro)
+
+> 本站聚焦「机场节点」与「机场推荐梯子」主题，提供客观、清晰、便于核验的服务筛选指南、方案对比、排行框架、使用体验测评、协议知识库、多平台使用教程及常见故障排查文章。
+
+## 主要栏目
+
+- 首页: https://jichangtizi.pro/
+- 机场推荐: https://jichangtizi.pro/tuijian/
+- 机场排行: https://jichangtizi.pro/paihang/
+- 机场测评: https://jichangtizi.pro/ceping/
+- 知识库: https://jichangtizi.pro/zhishiku/
+- 使用教程: https://jichangtizi.pro/jiaocheng/
+- 博客文章: https://jichangtizi.pro/blog/
+
+## 辅助与说明页面
+
+- 关于本站: https://jichangtizi.pro/about.html
+- 联系我们: https://jichangtizi.pro/contact.html
+- 隐私说明: https://jichangtizi.pro/privacy.html
+- 站点地图: https://jichangtizi.pro/sitemap.xml

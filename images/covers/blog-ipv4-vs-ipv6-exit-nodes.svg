@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="节点支持 IPv6 出口有什么用？双栈环境与分流注意事项">
+  <defs>
+    <linearGradient id="g-211978417" x1="0.04" y1="0" x2="1" y2="0.72">
+      <stop offset="0%" stop-color="#E3EBE6"/>
+      <stop offset="100%" stop-color="#D0DDD5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-211978417)"/>
+  
+  <rect x="0" y="0" width="1200" height="12" fill="#1F5C47"/>
+  <rect x="64" y="108" width="410" height="455" rx="12" fill="#C8D6CD" stroke="#B2C4B8" stroke-width="1.5"/><path d="M76 199.0 L76 226.5 L94 210.7 L112 191.0 L130 174.0 L148 165.1 L166 167.3 L184 179.9 L202 198.7 L220 217.6 L238 230.4 L256 233.0 L274 224.4 L292 207.5 L310 187.9 L328 171.8 L346 164.7 L364 168.8 L382 182.7 L400 202.0 L418 220.3 L436 231.6 L454 232.3" fill="none" stroke="#18241F" stroke-width="2.4" stroke-linecap="round" opacity="0.35"/><path d="M76 258.1 L76 251.3 L94 262.2 L112 272.8 L130 282.1 L148 289.5 L166 294.3 L184 296.1 L202 294.8 L220 290.5 L238 283.5 L256 274.4 L274 264.0 L292 253.1 L310 242.6 L328 233.4 L346 226.2 L364 221.7 L382 220.1 L400 221.7 L418 226.4 L436 233.6 L454 242.8" fill="none" stroke="#18241F" stroke-width="3.0" stroke-linecap="round" opacity="0.47"/><path d="M76 317.3 L76 304.7 L94 302.9 L112 305.2 L130 310.8 L148 318.2 L166 325.4 L184 330.3 L202 331.6 L220 328.9 L238 323.0 L256 315.5 L274 308.5 L292 303.9 L310 303.1 L328 306.3 L346 312.5 L364 320.1 L382 326.9 L400 331.0 L418 331.3 L436 327.7 L454 321.2" fill="none" stroke="#C8431A" stroke-width="2.4" stroke-linecap="round" opacity="0.59"/><path d="M76 376.5 L76 368.4 L94 353.2 L112 342.6 L130 338.8 L148 342.6 L166 353.0 L184 368.2 L202 385.0 L220 400.1 L238 410.5 L256 414.1 L274 410.1 L292 399.4 L310 384.1 L328 367.3 L346 352.3 L364 342.2 L382 338.9 L400 343.1 L418 354.0 L436 369.3 L454 386.1" fill="none" stroke="#18241F" stroke-width="3.3" stroke-linecap="round" opacity="0.71"/><path d="M76 435.6 L76 440.9 L94 458.8 L112 468.2 L130 465.7 L148 452.0 L166 432.4 L184 413.9 L202 403.4 L220 404.7 L238 417.4 L256 436.7 L274 455.7 L292 467.2 L310 467.2 L328 455.5 L346 436.6 L364 417.2 L382 404.6 L400 403.4 L418 414.0 L436 432.6 L454 452.2" fill="none" stroke="#1F5C47" stroke-width="5.3" stroke-linecap="round" opacity="0.83"/>
+  <rect x="530" y="128" width="110" height="40" rx="20" fill="#C8431A"/>
+  <text x="585" y="155" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#E3EBE6" text-anchor="middle">线路架构</text>
+  <text x="658" y="155" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#4A5F55">BLOG · 2026-10-16</text>
+  <text x="530" y="288" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#18241F">节点支持 IPv6 出口有什么</text>
+  <text x="530" y="350" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#18241F">用？双栈环境与分流注意…</text>
+  <line x1="530" y1="436" x2="1120" y2="436" stroke="#B2C4B8" stroke-width="2"/>
+  <text x="530" y="484" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#4A5F55">线路架构 · 实用整理 · jichangtizi.pro</text>
+  <text x="1120" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#4A5F55" text-anchor="end">JICHANGTIZI.PRO · #617</text>
+</svg>

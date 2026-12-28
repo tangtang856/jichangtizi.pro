@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="明明切了日本节点却仍显示国内？DNS 泄露导致定位错乱解析">
+  <defs>
+    <linearGradient id="g-1809888586" x1="0.00" y1="0" x2="1" y2="0.90">
+      <stop offset="0%" stop-color="#1C2636"/>
+      <stop offset="100%" stop-color="#29384F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1809888586)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#48B894"/>
+  <rect x="72" y="108" width="129" height="40" rx="4" fill="#48B894"/>
+  <text x="136.5" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">流媒体影音</text>
+  <text x="219" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9DAABA">BLOG · 2026-12-04</text>
+  <text x="72" y="280" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F2F5F9">明明切了日本节点却仍显示</text>
+  <text x="72" y="342" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F2F5F9">国内？DNS 泄露导致定位…</text>
+  <rect x="72" y="425" width="84" height="6" fill="#F09D51"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#9DAABA">流媒体影音 · 实用整理 · jichangtizi.pro</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9DAABA">jichangtizi.pro · #386</text>
+  <rect x="760" y="120" width="372" height="410" rx="12" fill="#243146" stroke="#3B4D6A" stroke-width="1.5"/><clipPath id="cl-2963721"><rect x="760" y="120" width="372" height="410" rx="12"/></clipPath><g clip-path="url(#cl-2963721)"><polygon points="713.283564709127,550 763.4677143469453,550 831.909543376416,100 781.7253937385976,100" fill="#48B894" opacity="0.39"/><polygon points="777.8460915020135,550 810.3321474600982,550 868.998913818172,100 836.5128578600873,100" fill="#F09D51" opacity="0.67"/><polygon points="859.3568301035889,550 897.8098136086815,550 967.4352762678504,100 928.9822927627579,100" fill="#F2F5F9" opacity="0.71"/><polygon points="930.9856783425702,550 974.8071961662998,550 1042.1830914867378,100 998.361573663008,100" fill="#48B894" opacity="0.39"/><polygon points="996.1546978811467,550 1020.4831104968408,550 1139.5153608439223,100 1115.1869482282282,100" fill="#F09D51" opacity="0.39"/><polygon points="1069.9391345714353,550 1105.3409605316951,550 1224.2247862748004,100 1188.8229603145405,100" fill="#F2F5F9" opacity="0.85"/><polygon points="1138.8973242718328,550 1176.7554096089277,550 1289.6031322752658,100 1251.7450469381708,100" fill="#48B894" opacity="0.63"/></g>
+</svg>

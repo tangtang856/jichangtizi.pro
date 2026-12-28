@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="iOS Shadowrocket（小火箭）导入订阅与分流教程">
+  <defs>
+    <linearGradient id="g-3138139475" x1="0.38" y1="0" x2="1" y2="0.98">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="100%" stop-color="#E9E1CF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-3138139475)"/>
+  
+  <rect x="0" y="0" width="1200" height="12" fill="#C8431A"/>
+  <g transform="rotate(-11.9 269 335.5)">
+          <rect x="92.3" y="146.3" width="338" height="391" rx="10" fill="#C8431A" stroke="#CBBFA6" stroke-width="1.5" opacity="0.68"/>
+          
+        </g><g transform="rotate(-4.9 269 335.5)">
+          <rect x="95.5" y="142.7" width="338" height="391" rx="10" fill="#255E4B" stroke="#CBBFA6" stroke-width="1.5" opacity="0.78"/>
+          
+        </g><g transform="rotate(-1.5 269 335.5)">
+          <rect x="107.5" y="150.8" width="338" height="391" rx="10" fill="#E5DCC8" stroke="#CBBFA6" stroke-width="1.5" opacity="0.88"/>
+          
+        </g><g transform="rotate(12.4 269 335.5)">
+          <rect x="99.4" y="136.9" width="338" height="391" rx="10" fill="#F7F3EA" stroke="#C8431A" stroke-width="3" opacity="0.98"/>
+          <rect x="125.39841154683381" y="168.89743038266897" width="143" height="12" rx="3" fill="#C8431A"/>
+          <rect x="125.39841154683381" y="198.89743038266897" width="260.07748649101705" height="9" rx="3" fill="#1B1E24" opacity="0.7"/>
+          <rect x="125.39841154683381" y="220.89743038266897" width="164.24232427645475" height="9" rx="3" fill="#575B63" opacity="0.6"/>
+          <rect x="125.39841154683381" y="242.89743038266897" width="203.95155198103748" height="9" rx="3" fill="#575B63" opacity="0.5"/>
+        </g>
+  <rect x="530" y="128" width="92" height="40" rx="20" fill="#255E4B"/>
+  <text x="576" y="155" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#F7F3EA" text-anchor="middle">iOS</text>
+  <text x="640" y="155" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#575B63">GUIDE · 入门</text>
+  <text x="530" y="288" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#1B1E24">iOS Shadowrocket（小火箭</text>
+  <text x="530" y="350" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#1B1E24">）导入订阅与分流教程</text>
+  <line x1="530" y1="436" x2="1120" y2="436" stroke="#CBBFA6" stroke-width="2"/>
+  <text x="530" y="484" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#575B63">分步教程 · iOS · 约 8 分钟</text>
+  <text x="1120" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#575B63" text-anchor="end">JICHANGTIZI.PRO · #675</text>
+</svg>

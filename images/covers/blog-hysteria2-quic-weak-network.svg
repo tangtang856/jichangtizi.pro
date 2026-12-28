@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Hysteria2 适合什么网络？高丢包与移动弱网场景实测思路">
+  <defs>
+    <linearGradient id="g-3869010640" x1="0.07" y1="0" x2="1" y2="0.93">
+      <stop offset="0%" stop-color="#2E3422"/>
+      <stop offset="100%" stop-color="#404830"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-3869010640)"/>
+  
+  <rect x="0" y="0" width="1200" height="12" fill="#E69F4E"/>
+  <rect x="64" y="108" width="410" height="455" rx="12" fill="#38402A" stroke="#505A3D" stroke-width="1.5"/><line x1="189.5" y1="181.4" x2="418.4" y2="148.7" stroke="#505A3D" stroke-width="1.4"/><line x1="257.3" y1="174.5" x2="353.4" y2="327.2" stroke="#505A3D" stroke-width="1.4"/><line x1="198.4" y1="378.0" x2="345.9" y2="218.7" stroke="#505A3D" stroke-width="1.4"/><line x1="326.5" y1="336.4" x2="366.7" y2="519.6" stroke="#505A3D" stroke-width="1.4"/><line x1="337.3" y1="344.3" x2="243.3" y2="327.5" stroke="#505A3D" stroke-width="1.4"/><line x1="262.6" y1="496.6" x2="107.9" y2="533.8" stroke="#505A3D" stroke-width="1.4"/><line x1="275.6" y1="390.5" x2="191.5" y2="462.5" stroke="#505A3D" stroke-width="1.4"/><line x1="362.6" y1="280.0" x2="256.5" y2="352.7" stroke="#505A3D" stroke-width="1.4"/><circle cx="189.5" cy="181.4" r="18.3" fill="#E69F4E" opacity="0.87"/><circle cx="418.4" cy="148.7" r="14.7" fill="#A8D08D" opacity="0.94"/><circle cx="257.3" cy="174.5" r="5.1" fill="#F4F3EC" opacity="0.41"/><circle cx="353.4" cy="327.2" r="12.8" fill="#F4F3EC" opacity="0.93"/><circle cx="198.4" cy="378.0" r="6.7" fill="#E69F4E" opacity="0.40"/><circle cx="345.9" cy="218.7" r="6.5" fill="#A8D08D" opacity="0.64"/><circle cx="326.5" cy="336.4" r="13.6" fill="#F4F3EC" opacity="0.82"/><circle cx="366.7" cy="519.6" r="8.9" fill="#F4F3EC" opacity="0.51"/><circle cx="337.3" cy="344.3" r="4.5" fill="#E69F4E" opacity="0.37"/><circle cx="243.3" cy="327.5" r="4.4" fill="#A8D08D" opacity="0.86"/><circle cx="262.6" cy="496.6" r="10.0" fill="#F4F3EC" opacity="0.64"/><circle cx="107.9" cy="533.8" r="7.9" fill="#F4F3EC" opacity="0.42"/><circle cx="275.6" cy="390.5" r="5.8" fill="#E69F4E" opacity="0.78"/><circle cx="191.5" cy="462.5" r="9.5" fill="#A8D08D" opacity="0.75"/><circle cx="362.6" cy="280.0" r="15.5" fill="#F4F3EC" opacity="0.50"/><circle cx="256.5" cy="352.7" r="4.9" fill="#F4F3EC" opacity="0.47"/>
+  <rect x="530" y="128" width="110" height="40" rx="20" fill="#A8D08D"/>
+  <text x="585" y="155" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#2E3422" text-anchor="middle">传输协议</text>
+  <text x="658" y="155" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#AEB39E">BLOG · 2026-10-24</text>
+  <text x="530" y="288" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#F4F3EC">Hysteria2 适合什么网络？</text>
+  <text x="530" y="350" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#F4F3EC">高丢包与移动弱网场景实…</text>
+  <line x1="530" y1="436" x2="1120" y2="436" stroke="#505A3D" stroke-width="2"/>
+  <text x="530" y="484" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#AEB39E">传输协议 · 实用整理 · jichangtizi.pro</text>
+  <text x="1120" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#AEB39E" text-anchor="end">JICHANGTIZI.PRO · #740</text>
+</svg>

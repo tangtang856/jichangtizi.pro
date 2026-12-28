@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="看懂机场维护公告里的常用术语：切入口、上游波动与倍率调整">
+  <defs>
+    <linearGradient id="g-3210547952" x1="0.29" y1="0" x2="1" y2="0.64">
+      <stop offset="0%" stop-color="#1C2636"/>
+      <stop offset="100%" stop-color="#29384F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-3210547952)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#48B894"/>
+  <rect x="72" y="108" width="110" height="40" rx="4" fill="#48B894"/>
+  <text x="127" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">维护指南</text>
+  <text x="200" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9DAABA">BLOG · 2026-10-06</text>
+  <text x="72" y="280" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F2F5F9">看懂机场维护公告里的常用</text>
+  <text x="72" y="342" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F2F5F9">术语：切入口、上游波动…</text>
+  <rect x="72" y="425" width="84" height="6" fill="#F09D51"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#9DAABA">维护指南 · 实用整理 · jichangtizi.pro</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9DAABA">jichangtizi.pro · #552</text>
+  <rect x="760" y="120" width="372" height="410" rx="12" fill="#243146" stroke="#3B4D6A" stroke-width="1.5"/><clipPath id="cl-7198533"><rect x="760" y="120" width="372" height="410" rx="12"/></clipPath><g clip-path="url(#cl-7198533)"><polygon points="700.0414308463223,550 718.5295219151303,550 813.9000209318474,100 795.4119298630394,100" fill="#48B894" opacity="0.42"/><polygon points="799.99748274715,550 842.6340790091393,550 963.2972391926063,100 920.660642930617,100" fill="#F09D51" opacity="0.65"/><polygon points="871.7102508229824,550 894.3025144093359,550 1009.0091993447082,100 986.4169357583547,100" fill="#F2F5F9" opacity="0.30"/><polygon points="956.4546552486718,550 999.9719371171668,550 1081.6619734526612,100 1038.1446915841661,100" fill="#48B894" opacity="0.88"/><polygon points="1047.581731028234,550 1093.566743193039,550 1177.3172526195024,100 1131.3322404546973,100" fill="#F09D51" opacity="0.66"/><polygon points="1127.0724908920624,550 1159.4704170866557,550 1260.4107145235562,100 1228.0127883289629,100" fill="#F2F5F9" opacity="0.61"/></g>
+</svg>

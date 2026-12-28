@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="15 个收录品牌一页速查：按预算、线路与场景快速对号入座">
+  <defs>
+    <linearGradient id="g-1494252872" x1="0.21" y1="0" x2="1" y2="0.73">
+      <stop offset="0%" stop-color="#1B1E24"/>
+      <stop offset="100%" stop-color="#2B313C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1494252872)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#E36238"/>
+  <rect x="72" y="108" width="110" height="40" rx="4" fill="#E36238"/>
+  <text x="127" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">品牌对比</text>
+  <text x="200" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#A7ADB8">BLOG · 2026-11-14</text>
+  <text x="72" y="280" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F5F2EB">15 个收录品牌一页速查：按</text>
+  <text x="72" y="342" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F5F2EB">预算、线路与场景快速对…</text>
+  <rect x="72" y="425" width="84" height="6" fill="#F2B84B"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#A7ADB8">品牌对比 · 实用整理 · jichangtizi.pro</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#A7ADB8">jichangtizi.pro · #972</text>
+  <rect x="760" y="120" width="372" height="410" rx="12" fill="#282E38" stroke="#3F4756" stroke-width="1.5"/><clipPath id="cl-9096281"><rect x="760" y="120" width="372" height="410" rx="12"/></clipPath><g clip-path="url(#cl-9096281)"><polygon points="703.7682892610319,550 729.4750106097199,550 781.2726277364418,100 755.5659063877538,100" fill="#E36238" opacity="0.64"/><polygon points="806.8717602115124,550 852.5769034764729,550 922.2391669653356,100 876.5340237003751,100" fill="#F2B84B" opacity="0.61"/><polygon points="914.067337964382,550 942.1972713407129,550 1047.087780181039,100 1018.9578468047082,100" fill="#F5F2EB" opacity="0.60"/><polygon points="1023.9826938596555,550 1044.4970142238774,550 1161.4197486083024,100 1140.9054282440804,100" fill="#E36238" opacity="0.50"/><polygon points="1119.183399852272,550 1164.1161867765709,550 1256.1840145265683,100 1211.2512276022694,100" fill="#F2B84B" opacity="0.88"/></g>
+</svg>

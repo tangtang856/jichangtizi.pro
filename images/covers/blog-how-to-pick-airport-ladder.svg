@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="机场推荐梯子怎么选：从月付试错到长期稳定搭配">
+  <defs>
+    <linearGradient id="g-1482080471" x1="0.12" y1="0" x2="1" y2="0.62">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="100%" stop-color="#E9E1CF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1482080471)"/>
+  
+  <rect x="0" y="0" width="1200" height="12" fill="#C8431A"/>
+  <rect x="64" y="108" width="410" height="455" rx="12" fill="#E5DCC8" stroke="#CBBFA6" stroke-width="1.5"/><circle cx="269" cy="335.5" r="43.0" fill="none" stroke="#CBBFA6" stroke-width="1.4"/><circle cx="269" cy="335.5" r="86.1" fill="none" stroke="#CBBFA6" stroke-width="1.4"/><circle cx="269" cy="335.5" r="129.1" fill="none" stroke="#CBBFA6" stroke-width="1.4"/><circle cx="269" cy="335.5" r="172.2" fill="none" stroke="#CBBFA6" stroke-width="1.4"/><path d="M152.6 246.8 A146.4 146.4 0 0 1 267.2 189.1" fill="none" stroke="#C8431A" stroke-width="14.7" stroke-linecap="round" opacity="0.82"/><path d="M288.1 422.3 A88.9 88.9 0 0 1 185.9 367.0" fill="none" stroke="#255E4B" stroke-width="9.1" stroke-linecap="round" opacity="0.82"/><path d="M119.6 305.5 A152.4 152.4 0 0 1 274.7 183.2" fill="none" stroke="#1B1E24" stroke-width="14.7" stroke-linecap="round" opacity="0.82"/><path d="M275.1 417.4 A82.1 82.1 0 0 1 228.9 407.2" fill="none" stroke="#255E4B" stroke-width="13.9" stroke-linecap="round" opacity="0.82"/><path d="M318.3 429.7 A106.3 106.3 0 0 1 224.1 431.9" fill="none" stroke="#1B1E24" stroke-width="8.9" stroke-linecap="round" opacity="0.82"/><circle cx="269" cy="335.5" r="10" fill="#C8431A"/>
+  <rect x="530" y="128" width="110" height="40" rx="20" fill="#255E4B"/>
+  <text x="585" y="155" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#F7F3EA" text-anchor="middle">专题笔记</text>
+  <text x="658" y="155" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#575B63">BLOG · 2026-12-06</text>
+  <text x="530" y="288" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#1B1E24">机场推荐梯子怎么选：从月</text>
+  <text x="530" y="350" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#1B1E24">付试错到长期稳定搭配</text>
+  <line x1="530" y1="436" x2="1120" y2="436" stroke="#CBBFA6" stroke-width="2"/>
+  <text x="530" y="484" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#575B63">专题笔记 · 实用整理 · jichangtizi.pro</text>
+  <text x="1120" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#575B63" text-anchor="end">JICHANGTIZI.PRO · #171</text>
+</svg>

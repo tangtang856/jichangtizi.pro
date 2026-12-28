@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Windows 使用 v2rayN 导入订阅与路由规则教程">
+  <defs>
+    <linearGradient id="g-4215448507" x1="0.31" y1="0" x2="1" y2="0.85">
+      <stop offset="0%" stop-color="#1C2636"/>
+      <stop offset="100%" stop-color="#29384F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-4215448507)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#48B894"/>
+  <rect x="72" y="108" width="167" height="40" rx="4" fill="#48B894"/>
+  <text x="155.5" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Windows</text>
+  <text x="257" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9DAABA">GUIDE · 入门</text>
+  <text x="72" y="280" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F2F5F9">Windows 使用 v2rayN 导入</text>
+  <text x="72" y="342" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F2F5F9">订阅与路由规则教程</text>
+  <rect x="72" y="425" width="84" height="6" fill="#F09D51"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#9DAABA">分步教程 · Windows · 约 10 分钟</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9DAABA">jichangtizi.pro · #707</text>
+  <rect x="760" y="120" width="372" height="410" rx="12" fill="#243146" stroke="#3B4D6A" stroke-width="1.5"/><line x1="780" y1="156.0" x2="1112" y2="156.0" stroke="#3B4D6A" stroke-dasharray="4 4"/><line x1="780" y1="268.7" x2="1112" y2="268.7" stroke="#3B4D6A" stroke-dasharray="4 4"/><line x1="780" y1="381.3" x2="1112" y2="381.3" stroke="#3B4D6A" stroke-dasharray="4 4"/><line x1="780" y1="494.0" x2="1112" y2="494.0" stroke="#3B4D6A" stroke-dasharray="4 4"/><rect x="787.0" y="210.1" width="21.0" height="295.9" rx="3" fill="#48B894" opacity="0.70"/><rect x="814.0" y="305.7" width="21.0" height="200.3" rx="3" fill="#F2F5F9" opacity="0.75"/><rect x="841.0" y="207.5" width="21.0" height="298.5" rx="3" fill="#48B894" opacity="0.76"/><rect x="868.0" y="317.5" width="21.0" height="188.5" rx="3" fill="#48B894" opacity="0.74"/><rect x="895.0" y="414.6" width="21.0" height="91.4" rx="3" fill="#F2F5F9" opacity="0.55"/><rect x="922.0" y="244.7" width="21.0" height="261.3" rx="3" fill="#F2F5F9" opacity="0.74"/><rect x="949.0" y="454.5" width="21.0" height="51.5" rx="3" fill="#F09D51" opacity="0.73"/><rect x="976.0" y="296.7" width="21.0" height="209.3" rx="3" fill="#48B894" opacity="0.79"/><rect x="1003.0" y="235.2" width="21.0" height="270.8" rx="3" fill="#48B894" opacity="0.84"/><rect x="1030.0" y="321.5" width="21.0" height="184.5" rx="3" fill="#F09D51" opacity="0.60"/><rect x="1057.0" y="352.9" width="21.0" height="153.1" rx="3" fill="#48B894" opacity="0.71"/><rect x="1084.0" y="445.1" width="21.0" height="60.9" rx="3" fill="#F2F5F9" opacity="0.88"/>
+</svg>

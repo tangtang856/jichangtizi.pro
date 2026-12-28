@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="跨界 vs 全球云：¥20/月 120GB 主力中转与全专线对比">
+  <defs>
+    <linearGradient id="g-4135547068" x1="0.06" y1="0" x2="1" y2="0.82">
+      <stop offset="0%" stop-color="#24333F"/>
+      <stop offset="100%" stop-color="#314656"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-4135547068)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#F2B14C"/>
+  <rect x="72" y="108" width="110" height="40" rx="4" fill="#F2B14C"/>
+  <text x="127" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">品牌对比</text>
+  <text x="200" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9EB1BF">BLOG · 2026-11-06</text>
+  <text x="72" y="280" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F0F4F7">跨界 vs 全球云：¥20/月 1</text>
+  <text x="72" y="342" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F0F4F7">20GB 主力中转与全专线对比</text>
+  <rect x="72" y="425" width="84" height="6" fill="#E36B44"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#9EB1BF">品牌对比 · 实用整理 · jichangtizi.pro</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9EB1BF">jichangtizi.pro · #368</text>
+  <rect x="760" y="120" width="372" height="410" rx="12" fill="#2B3E4D" stroke="#42596B" stroke-width="1.5"/><path d="M772 419.9 C867.5 241.6, 994.3 445.6, 1120 424.7" fill="none" stroke="#F2B14C" stroke-width="2.3" opacity="0.58"/><path d="M772 217.2 C846.2 304.0, 1038.7 434.7, 1120 317.5" fill="none" stroke="#E36B44" stroke-width="3.5" opacity="0.83"/><path d="M772 308.1 C878.7 121.4, 946.7 246.7, 1120 181.2" fill="none" stroke="#F0F4F7" stroke-width="2.7" opacity="0.63"/><path d="M772 429.3 C854.6 124.9, 998.5 141.4, 1120 274.1" fill="none" stroke="#F2B14C" stroke-width="2.6" opacity="0.41"/><path d="M772 382.6 C883.3 144.7, 949.9 264.2, 1120 170.1" fill="none" stroke="#E36B44" stroke-width="3.7" opacity="0.83"/><path d="M772 385.5 C887.9 525.6, 964.7 278.5, 1120 347.5" fill="none" stroke="#F0F4F7" stroke-width="2.7" opacity="0.42"/><path d="M772 178.0 C923.1 254.6, 1051.6 258.0, 1120 378.9" fill="none" stroke="#F2B14C" stroke-width="2.0" opacity="0.72"/><path d="M772 496.0 C897.2 155.0, 985.9 509.4, 1120 457.1" fill="none" stroke="#E36B44" stroke-width="3.7" opacity="0.50"/><path d="M772 206.3 C913.0 524.5, 1041.4 341.2, 1120 354.7" fill="none" stroke="#F0F4F7" stroke-width="4.3" opacity="0.83"/><path d="M772 217.1 C881.2 158.8, 996.9 129.5, 1120 157.3" fill="none" stroke="#F2B14C" stroke-width="4.2" opacity="0.49"/><path d="M772 262.3 C945.3 449.4, 970.6 222.8, 1120 168.5" fill="none" stroke="#E36B44" stroke-width="4.4" opacity="0.81"/>
+</svg>

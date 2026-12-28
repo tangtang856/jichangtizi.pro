@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="在线订阅转换安全吗？什么时候该用本地工具替代">
+  <defs>
+    <linearGradient id="g-1976526734" x1="0.08" y1="0" x2="1" y2="0.62">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="100%" stop-color="#E9E1CF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1976526734)"/>
+  
+  <rect x="0" y="0" width="1200" height="12" fill="#C8431A"/>
+  <rect x="64" y="108" width="410" height="455" rx="12" fill="#E5DCC8" stroke="#CBBFA6" stroke-width="1.5"/><polygon points="199.5,455.5 192.3,391.5 250.9,364.8 294.3,412.4 262.6,468.4" fill="#C8431A" stroke="#C8431A" stroke-width="3" opacity="0.43"/><polygon points="239.1,317.4 236.2,291.6 257.1,276.1 280.9,286.5 283.8,312.3 263.0,327.7" fill="none" stroke="#255E4B" stroke-width="3" opacity="0.82"/><polygon points="371.3,370.1 351.5,351.1 354.0,323.7 376.9,308.6 403.0,317.2 412.7,342.9 398.5,366.4" fill="#1B1E24" stroke="#1B1E24" stroke-width="3" opacity="0.74"/><polygon points="348.2,383.8 378.0,334.1 434.5,347.1 439.6,404.8 386.3,427.5" fill="none" stroke="#C8431A" stroke-width="3" opacity="0.45"/><polygon points="303.6,310.7 261.5,306.6 244.0,268.1 268.6,233.6 310.7,237.7 328.2,276.3" fill="#255E4B" stroke="#255E4B" stroke-width="3" opacity="0.67"/><polygon points="436.7,353.1 423.2,367.4 403.5,365.8 392.5,349.4 398.5,330.6 416.9,323.5 433.9,333.5" fill="none" stroke="#1B1E24" stroke-width="3" opacity="0.80"/><polygon points="332.4,522.5 291.8,543.5 259.3,511.3 279.8,470.5 325.0,477.4" fill="#C8431A" stroke="#C8431A" stroke-width="3" opacity="0.41"/><polygon points="432.0,233.0 390.1,259.1 346.7,235.8 345.1,186.5 387.0,160.5 430.4,183.8" fill="none" stroke="#255E4B" stroke-width="3" opacity="0.44"/>
+  <rect x="530" y="128" width="110" height="40" rx="20" fill="#255E4B"/>
+  <text x="585" y="155" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#F7F3EA" text-anchor="middle">隐私安全</text>
+  <text x="658" y="155" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#575B63">BLOG · 2026-12-17</text>
+  <text x="530" y="288" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#1B1E24">在线订阅转换安全吗？什么</text>
+  <text x="530" y="350" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#1B1E24">时候该用本地工具替代</text>
+  <line x1="530" y1="436" x2="1120" y2="436" stroke="#CBBFA6" stroke-width="2"/>
+  <text x="530" y="484" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#575B63">隐私安全 · 实用整理 · jichangtizi.pro</text>
+  <text x="1120" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#575B63" text-anchor="end">JICHANGTIZI.PRO · #834</text>
+</svg>

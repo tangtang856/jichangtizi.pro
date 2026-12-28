@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="局域网共享代理给 Switch、PS5 或 Apple TV 教程">
+  <defs>
+    <linearGradient id="g-158875458" x1="0.26" y1="0" x2="1" y2="0.98">
+      <stop offset="0%" stop-color="#1C2636"/>
+      <stop offset="100%" stop-color="#29384F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-158875458)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#48B894"/>
+  <rect x="72" y="108" width="148" height="40" rx="4" fill="#48B894"/>
+  <text x="146" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">跨平台与进阶</text>
+  <text x="238" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9DAABA">GUIDE · 进阶</text>
+  <text x="72" y="280" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F2F5F9">局域网共享代理给 Switch、</text>
+  <text x="72" y="342" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F2F5F9">PS5 或 Apple TV 教程</text>
+  <rect x="72" y="425" width="84" height="6" fill="#F09D51"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#9DAABA">分步教程 · 跨平台与进阶 · 约 10 分钟</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9DAABA">jichangtizi.pro · #358</text>
+  <rect x="760" y="120" width="372" height="410" rx="12" fill="#243146" stroke="#3B4D6A" stroke-width="1.5"/><path d="M772 202.0 L772 168.2 L790 179.7 L808 195.3 L826 212.1 L844 227.1 L862 237.5 L880 241.4 L898 238.2 L916 228.3 L934 213.7 L952 196.9 L970 181.0 L988 169.0 L1006 163.0 L1024 164.1 L1042 172.1 L1060 185.5 L1078 202.0 L1096 218.4 L1114 231.9" fill="none" stroke="#F2F5F9" stroke-width="4.8" stroke-linecap="round" opacity="0.35"/><path d="M772 246.4 L772 269.8 L790 266.1 L808 256.7 L826 244.3 L844 232.5 L862 224.8 L880 223.3 L898 228.4 L916 238.8 L934 251.4 L952 262.5 L970 269.0 L988 269.0 L1006 262.4 L1024 251.3 L1042 238.7 L1060 228.4 L1078 223.2 L1096 224.8 L1114 232.6" fill="none" stroke="#F2F5F9" stroke-width="3.0" stroke-linecap="round" opacity="0.45"/><path d="M772 290.8 L772 279.8 L790 268.9 L808 262.0 L826 260.5 L844 264.6 L862 273.5 L880 285.6 L898 298.7 L916 310.3 L934 318.4 L952 321.3 L970 318.6 L988 310.8 L1006 299.3 L1024 286.2 L1042 274.0 L1060 264.9 L1078 260.6 L1096 261.8 L1114 268.4" fill="none" stroke="#F2F5F9" stroke-width="4.1" stroke-linecap="round" opacity="0.55"/><path d="M772 335.3 L772 311.9 L790 313.7 L808 320.4 L826 330.4 L844 341.4 L862 351.1 L880 357.2 L898 358.5 L916 354.6 L934 346.4 L952 335.8 L970 325.0 L988 316.5 L1006 312.1 L1024 312.9 L1042 318.7 L1060 328.1 L1078 339.1 L1096 349.3 L1114 356.3" fill="none" stroke="#F09D51" stroke-width="5.0" stroke-linecap="round" opacity="0.65"/><path d="M772 379.7 L772 397.8 L790 395.9 L808 389.0 L826 379.1 L844 369.5 L862 363.0 L880 361.7 L898 366.0 L916 374.6 L934 384.8 L952 393.4 L970 397.6 L988 396.3 L1006 389.8 L1024 380.1 L1042 370.3 L1060 363.4 L1078 361.6 L1096 365.4 L1114 373.7" fill="none" stroke="#F2F5F9" stroke-width="2.6" stroke-linecap="round" opacity="0.75"/><path d="M772 424.1 L772 416.7 L790 427.1 L808 436.5 L826 441.4 L844 440.1 L862 433.1 L880 422.9 L898 413.1 L916 407.2 L934 407.4 L952 413.5 L970 423.4 L988 433.5 L1006 440.3 L1024 441.3 L1042 436.1 L1060 426.7 L1078 416.3 L1096 408.7 L1114 406.6" fill="none" stroke="#48B894" stroke-width="3.0" stroke-linecap="round" opacity="0.85"/>
+</svg>

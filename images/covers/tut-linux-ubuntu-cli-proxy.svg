@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Linux（Ubuntu/Debian）命令行代理与 apt/curl 配置教程">
+  <defs>
+    <linearGradient id="g-577795573" x1="0.29" y1="0" x2="1" y2="0.68">
+      <stop offset="0%" stop-color="#8C351D"/>
+      <stop offset="100%" stop-color="#B54727"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-577795573)"/>
+  
+  <rect x="52" y="46" width="1096" height="318" rx="12" fill="#742B17" stroke="#C86446" stroke-width="1.5"/><polygon points="787.0,174.4 749.1,148.6 761.9,104.6 807.7,103.2 823.2,146.3" fill="#FFD07A" stroke="#FFD07A" stroke-width="3" opacity="0.63"/><polygon points="672.2,319.5 648.3,334.0 623.8,320.5 623.2,292.6 647.1,278.1 671.6,291.5" fill="none" stroke="#1B1E24" stroke-width="3" opacity="0.53"/><polygon points="653.5,278.2 630.8,311.5 590.5,314.4 563.2,284.8 569.2,245.0 604.2,224.9 641.7,239.7" fill="#FFF8F3" stroke="#FFF8F3" stroke-width="3" opacity="0.84"/><polygon points="957.8,123.2 953.9,98.6 976.2,87.4 993.7,105.1 982.4,127.2" fill="none" stroke="#FFD07A" stroke-width="3" opacity="0.37"/><polygon points="523.8,136.6 529.8,103.5 561.5,92.3 587.1,114.1 581.1,147.1 549.4,158.4" fill="#1B1E24" stroke="#1B1E24" stroke-width="3" opacity="0.36"/><polygon points="1082.4,168.1 1038.3,152.2 1023.3,107.9 1048.6,68.5 1095.1,63.7 1127.9,97.1 1122.2,143.6" fill="none" stroke="#FFF8F3" stroke-width="3" opacity="0.46"/>
+  <rect x="72" y="388" width="205" height="34" rx="4" fill="#FFD07A"/>
+  <text x="174.5" y="412" font-family="'Microsoft YaHei UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Linux与软路由</text>
+  <text x="295" y="412" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#F1CBBF">GUIDE · 进阶 · #173</text>
+  <text x="72" y="472" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#FFF8F3">Linux（Ubuntu/Debian）命令行代理与</text>
+  <text x="72" y="528" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#FFF8F3">apt/curl 配置教程</text>
+  <text x="1128" y="616" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" fill="#F1CBBF" text-anchor="end">分步教程 · Linux与软路由 · 约 10 分钟</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="远程办公选机场节点看什么？延迟抖动、丢包与会议稳定优先">
+  <defs>
+    <linearGradient id="g-1947609299" x1="0.15" y1="0" x2="1" y2="0.90">
+      <stop offset="0%" stop-color="#E3EBE6"/>
+      <stop offset="100%" stop-color="#D0DDD5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1947609299)"/>
+  
+  <rect x="0" y="0" width="1200" height="12" fill="#1F5C47"/>
+  <rect x="64" y="108" width="410" height="455" rx="12" fill="#C8D6CD" stroke="#B2C4B8" stroke-width="1.5"/><line x1="338.9" y1="413.2" x2="93.8" y2="302.4" stroke="#B2C4B8" stroke-width="1.4"/><line x1="101.3" y1="400.7" x2="382.3" y2="140.2" stroke="#B2C4B8" stroke-width="1.4"/><line x1="268.7" y1="306.3" x2="191.4" y2="314.0" stroke="#B2C4B8" stroke-width="1.4"/><line x1="217.9" y1="172.4" x2="105.6" y2="424.2" stroke="#B2C4B8" stroke-width="1.4"/><line x1="253.6" y1="437.7" x2="123.3" y2="186.2" stroke="#B2C4B8" stroke-width="1.4"/><line x1="389.7" y1="260.8" x2="403.7" y2="409.9" stroke="#B2C4B8" stroke-width="1.4"/><line x1="337.1" y1="422.5" x2="201.7" y2="338.7" stroke="#B2C4B8" stroke-width="1.4"/><line x1="258.6" y1="452.3" x2="157.7" y2="139.1" stroke="#B2C4B8" stroke-width="1.4"/><line x1="226.0" y1="179.5" x2="183.8" y2="494.3" stroke="#B2C4B8" stroke-width="1.4"/><circle cx="338.9" cy="413.2" r="19.5" fill="#1F5C47" opacity="0.76"/><circle cx="93.8" cy="302.4" r="15.8" fill="#C8431A" opacity="0.49"/><circle cx="101.3" cy="400.7" r="16.2" fill="#18241F" opacity="0.85"/><circle cx="382.3" cy="140.2" r="10.1" fill="#18241F" opacity="0.62"/><circle cx="268.7" cy="306.3" r="17.5" fill="#1F5C47" opacity="0.79"/><circle cx="191.4" cy="314.0" r="19.5" fill="#C8431A" opacity="0.49"/><circle cx="217.9" cy="172.4" r="10.0" fill="#18241F" opacity="0.86"/><circle cx="105.6" cy="424.2" r="4.8" fill="#18241F" opacity="0.90"/><circle cx="253.6" cy="437.7" r="5.1" fill="#1F5C47" opacity="0.71"/><circle cx="123.3" cy="186.2" r="19.8" fill="#C8431A" opacity="0.42"/><circle cx="389.7" cy="260.8" r="13.5" fill="#18241F" opacity="0.62"/><circle cx="403.7" cy="409.9" r="5.7" fill="#18241F" opacity="0.58"/><circle cx="337.1" cy="422.5" r="13.3" fill="#1F5C47" opacity="0.64"/><circle cx="201.7" cy="338.7" r="12.2" fill="#C8431A" opacity="0.72"/><circle cx="258.6" cy="452.3" r="7.6" fill="#18241F" opacity="0.74"/><circle cx="157.7" cy="139.1" r="5.3" fill="#18241F" opacity="0.44"/><circle cx="226.0" cy="179.5" r="15.3" fill="#1F5C47" opacity="0.59"/><circle cx="183.8" cy="494.3" r="6.5" fill="#C8431A" opacity="0.37"/><circle cx="233.4" cy="360.1" r="7.7" fill="#18241F" opacity="0.37"/>
+  <rect x="530" y="128" width="110" height="40" rx="20" fill="#C8431A"/>
+  <text x="585" y="155" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#E3EBE6" text-anchor="middle">方案选型</text>
+  <text x="658" y="155" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#4A5F55">BLOG · 2026-10-06</text>
+  <text x="530" y="288" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#18241F">远程办公选机场节点看什么</text>
+  <text x="530" y="350" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#18241F">？延迟抖动、丢包与会议…</text>
+  <line x1="530" y1="436" x2="1120" y2="436" stroke="#B2C4B8" stroke-width="2"/>
+  <text x="530" y="484" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#4A5F55">方案选型 · 实用整理 · jichangtizi.pro</text>
+  <text x="1120" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#4A5F55" text-anchor="end">JICHANGTIZI.PRO · #399</text>
+</svg>

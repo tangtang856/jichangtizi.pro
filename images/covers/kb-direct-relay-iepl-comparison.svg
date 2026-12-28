@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="直连、中转与专线有什么区别？一张表看懂线路成本与稳定性">
+  <defs>
+    <linearGradient id="g-511091592" x1="0.07" y1="0" x2="1" y2="0.95">
+      <stop offset="0%" stop-color="#8C351D"/>
+      <stop offset="100%" stop-color="#B54727"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-511091592)"/>
+  
+  <rect x="52" y="46" width="1096" height="318" rx="12" fill="#742B17" stroke="#C86446" stroke-width="1.5"/><circle cx="600" cy="205" r="33.4" fill="none" stroke="#C86446" stroke-width="1.4"/><circle cx="600" cy="205" r="66.8" fill="none" stroke="#C86446" stroke-width="1.4"/><circle cx="600" cy="205" r="100.2" fill="none" stroke="#C86446" stroke-width="1.4"/><circle cx="600" cy="205" r="133.6" fill="none" stroke="#C86446" stroke-width="1.4"/><path d="M545.7 203.6 A54.4 54.4 0 0 1 562.7 165.5" fill="none" stroke="#FFD07A" stroke-width="6.8" stroke-linecap="round" opacity="0.82"/><path d="M699.9 264.4 A116.3 116.3 0 0 1 595.8 321.2" fill="none" stroke="#1B1E24" stroke-width="12.0" stroke-linecap="round" opacity="0.82"/><path d="M512.4 267.8 A107.8 107.8 0 0 1 493.2 190.6" fill="none" stroke="#FFF8F3" stroke-width="13.7" stroke-linecap="round" opacity="0.82"/><path d="M498.7 166.7 A108.3 108.3 0 0 1 564.2 102.8" fill="none" stroke="#1B1E24" stroke-width="15.1" stroke-linecap="round" opacity="0.82"/><path d="M717.0 183.2 A119.1 119.1 0 0 1 711.6 246.4" fill="none" stroke="#FFF8F3" stroke-width="11.4" stroke-linecap="round" opacity="0.82"/><circle cx="600" cy="205" r="10" fill="#FFD07A"/>
+  <rect x="72" y="388" width="92" height="34" rx="4" fill="#FFD07A"/>
+  <text x="118" y="412" font-family="'Microsoft YaHei UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">知识库</text>
+  <text x="182" y="412" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#F1CBBF">WIKI · 03 · #592</text>
+  <text x="72" y="472" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#FFF8F3">直连、中转与专线有什么区别？一张表</text>
+  <text x="72" y="528" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#FFF8F3">看懂线路成本与稳定性</text>
+  <text x="1128" y="616" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" fill="#F1CBBF" text-anchor="end">基础百科 · 通俗图解指南</text>
+</svg>

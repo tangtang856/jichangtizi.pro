@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="大佬云 深度测评">
+  <defs>
+    <linearGradient id="g-2339152098" x1="0.16" y1="0" x2="1" y2="0.90">
+      <stop offset="0%" stop-color="#F7E7DF"/>
+      <stop offset="100%" stop-color="#EDD2C5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-2339152098)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#D4B09F" stroke-width="2"/>
+  <rect x="76" y="102" width="148" height="40" rx="4" fill="#2B1F1B"/>
+  <text x="150" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#F7E7DF" text-anchor="middle">TOP #4</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#B63A17" text-anchor="end">#898</text>
+  <text x="76" y="300" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#2B1F1B">大佬云 深度测评</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#B63A17"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#6F544A">¥18/月起 · 180–450 GB/月</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#6F544A">REVIEW · 参考分 9.4 · jichangtizi.pro</text>
+  <g transform="translate(788, 165)">
+    <rect width="326" height="326" rx="12" fill="#E6C6B7" stroke="#D4B09F" stroke-width="2"/>
+    <rect width="326" height="9" rx="4" fill="#B63A17"/>
+    <text x="163" y="156.48" font-family="ui-monospace, Menlo, sans-serif" font-size="78" font-weight="800" fill="#B63A17" text-anchor="middle">9.4</text>
+    <text x="163" y="218.42000000000002" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="24" font-weight="700" fill="#2B1F1B" text-anchor="middle">¥18/月起</text>
+    <text x="163" y="280.36" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#6F544A" text-anchor="middle">REVIEW · 参考分 9.4</text>
+  </g>
+</svg>

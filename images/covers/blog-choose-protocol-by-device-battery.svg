@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="手机端选哪种协议更省电？SS、Trojan、VLESS 与 UDP 对比">
+  <defs>
+    <linearGradient id="g-2344870193" x1="0.16" y1="0" x2="1" y2="0.79">
+      <stop offset="0%" stop-color="#F7E7DF"/>
+      <stop offset="100%" stop-color="#EDD2C5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-2344870193)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#D4B09F" stroke-width="2"/>
+  <rect x="76" y="102" width="110" height="40" rx="4" fill="#2B1F1B"/>
+  <text x="131" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#F7E7DF" text-anchor="middle">传输协议</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#B63A17" text-anchor="end">#393</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#2B1F1B">手机端选哪种协议更省电？S</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#2B1F1B">S、Trojan、VLESS 与 UD…</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#B63A17"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#6F544A">传输协议 · 实用整理 · jichangtizi.pro</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#6F544A">BLOG · 2026-10-30 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#E6C6B7" stroke="#D4B09F" stroke-width="1.5"/><polygon points="850.6,380.5 842.8,352.6 867.0,336.5 889.7,354.6 879.6,381.8" fill="#B63A17" stroke="#B63A17" stroke-width="3" opacity="0.68"/><polygon points="816.4,421.1 801.9,390.1 821.6,362.0 855.7,365.0 870.2,396.0 850.6,424.1" fill="none" stroke="#2B4C65" stroke-width="3" opacity="0.80"/><polygon points="846.8,266.1 838.4,251.2 844.7,235.4 861.1,230.5 875.1,240.3 876.2,257.3 863.6,268.8" fill="#2B1F1B" stroke="#2B1F1B" stroke-width="3" opacity="0.46"/><polygon points="873.1,243.8 844.0,262.6 817.1,240.7 829.6,208.3 864.3,210.3" fill="none" stroke="#B63A17" stroke-width="3" opacity="0.55"/><polygon points="778.4,258.2 785.0,224.8 817.3,214.0 842.8,236.4 836.1,269.8 803.9,280.7" fill="#2B4C65" stroke="#2B4C65" stroke-width="3" opacity="0.66"/><polygon points="797.7,416.3 764.5,383.1 769.7,336.5 809.4,311.6 853.7,327.0 869.2,371.3 844.3,411.0" fill="none" stroke="#2B1F1B" stroke-width="3" opacity="0.54"/><polygon points="858.0,397.2 835.2,420.0 806.4,405.4 811.5,373.5 843.3,368.4" fill="#B63A17" stroke="#B63A17" stroke-width="3" opacity="0.90"/>
+</svg>

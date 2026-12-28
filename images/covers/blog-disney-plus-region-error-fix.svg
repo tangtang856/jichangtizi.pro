@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Disney+ 提示地区不可用或加载不出封面怎么排查">
+  <defs>
+    <linearGradient id="g-3436083110" x1="0.25" y1="0" x2="1" y2="0.60">
+      <stop offset="0%" stop-color="#E6EBF0"/>
+      <stop offset="100%" stop-color="#D4DCE5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-3436083110)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#B4C1CE" stroke-width="2"/>
+  <rect x="76" y="102" width="129" height="40" rx="4" fill="#17212B"/>
+  <text x="140.5" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#E6EBF0" text-anchor="middle">流媒体影音</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#2E4E6E" text-anchor="end">#210</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#17212B">Disney+ 提示地区不可用或</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#17212B">加载不出封面怎么排查</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#2E4E6E"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#4F5D6B">流媒体影音 · 实用整理 · jichangtizi.pro</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#4F5D6B">BLOG · 2026-11-27 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#CBD5DF" stroke="#B4C1CE" stroke-width="1.5"/><circle cx="942" cy="358" r="38.6" fill="none" stroke="#B4C1CE" stroke-width="1.4"/><circle cx="942" cy="358" r="77.3" fill="none" stroke="#B4C1CE" stroke-width="1.4"/><circle cx="942" cy="358" r="115.9" fill="none" stroke="#B4C1CE" stroke-width="1.4"/><circle cx="942" cy="358" r="154.6" fill="none" stroke="#B4C1CE" stroke-width="1.4"/><path d="M948.6 283.6 A74.7 74.7 0 0 1 1016.6 355.5" fill="none" stroke="#2E4E6E" stroke-width="15.1" stroke-linecap="round" opacity="0.82"/><path d="M857.8 243.1 A142.4 142.4 0 0 1 1001.6 228.6" fill="none" stroke="#C8431A" stroke-width="15.6" stroke-linecap="round" opacity="0.82"/><path d="M1035.2 436.1 A121.6 121.6 0 0 1 897.0 470.9" fill="none" stroke="#17212B" stroke-width="14.7" stroke-linecap="round" opacity="0.82"/><path d="M990.4 293.1 A81.0 81.0 0 0 1 1022.5 366.4" fill="none" stroke="#C8431A" stroke-width="11.8" stroke-linecap="round" opacity="0.82"/><path d="M1008.9 300.6 A88.1 88.1 0 0 1 1027.3 336.0" fill="none" stroke="#17212B" stroke-width="7.0" stroke-linecap="round" opacity="0.82"/><circle cx="942" cy="358" r="10" fill="#2E4E6E"/>
+</svg>

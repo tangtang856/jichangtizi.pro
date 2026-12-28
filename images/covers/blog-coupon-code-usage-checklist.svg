@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="使用机场专属优惠码前必查的 4 个细节：续费价与有效期">
+  <defs>
+    <linearGradient id="g-1355662833" x1="0.29" y1="0" x2="1" y2="0.88">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="100%" stop-color="#E9E1CF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1355662833)"/>
+  
+  <rect x="0" y="0" width="1200" height="12" fill="#C8431A"/>
+  <rect x="64" y="108" width="410" height="455" rx="12" fill="#E5DCC8" stroke="#CBBFA6" stroke-width="1.5"/><circle cx="269" cy="335.5" r="43.0" fill="none" stroke="#CBBFA6" stroke-width="1.4"/><circle cx="269" cy="335.5" r="86.1" fill="none" stroke="#CBBFA6" stroke-width="1.4"/><circle cx="269" cy="335.5" r="129.1" fill="none" stroke="#CBBFA6" stroke-width="1.4"/><circle cx="269" cy="335.5" r="172.2" fill="none" stroke="#CBBFA6" stroke-width="1.4"/><path d="M160.3 337.4 A108.7 108.7 0 0 1 254.1 227.8" fill="none" stroke="#C8431A" stroke-width="15.9" stroke-linecap="round" opacity="0.82"/><path d="M200.1 261.3 A101.3 101.3 0 0 1 316.5 246.1" fill="none" stroke="#255E4B" stroke-width="14.3" stroke-linecap="round" opacity="0.82"/><path d="M388.5 310.5 A122.1 122.1 0 0 1 329.9 441.3" fill="none" stroke="#1B1E24" stroke-width="8.0" stroke-linecap="round" opacity="0.82"/><path d="M382.8 345.3 A114.2 114.2 0 0 1 355.3 410.2" fill="none" stroke="#255E4B" stroke-width="9.6" stroke-linecap="round" opacity="0.82"/><path d="M250.9 433.9 A100.0 100.0 0 0 1 182.3 385.3" fill="none" stroke="#1B1E24" stroke-width="8.7" stroke-linecap="round" opacity="0.82"/><circle cx="269" cy="335.5" r="10" fill="#C8431A"/>
+  <rect x="530" y="128" width="110" height="40" rx="20" fill="#255E4B"/>
+  <text x="585" y="155" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#F7F3EA" text-anchor="middle">方案选型</text>
+  <text x="658" y="155" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#575B63">BLOG · 2026-10-08</text>
+  <text x="530" y="288" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#1B1E24">使用机场专属优惠码前必查</text>
+  <text x="530" y="350" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#1B1E24">的 4 个细节：续费价与有…</text>
+  <line x1="530" y1="436" x2="1120" y2="436" stroke="#CBBFA6" stroke-width="2"/>
+  <text x="530" y="484" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#575B63">方案选型 · 实用整理 · jichangtizi.pro</text>
+  <text x="1120" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#575B63" text-anchor="end">JICHANGTIZI.PRO · #133</text>
+</svg>

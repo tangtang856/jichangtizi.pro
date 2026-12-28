@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="暮光网络 vs 灵动云：¥20 档位节点对比与适用人群">
+  <defs>
+    <linearGradient id="g-1182602953" x1="0.26" y1="0" x2="1" y2="0.74">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="100%" stop-color="#E9E1CF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1182602953)"/>
+  
+  <rect x="0" y="0" width="1200" height="12" fill="#C8431A"/>
+  <rect x="64" y="108" width="410" height="455" rx="12" fill="#E5DCC8" stroke="#CBBFA6" stroke-width="1.5"/><line x1="84" y1="144.0" x2="454" y2="144.0" stroke="#CBBFA6" stroke-dasharray="4 4"/><line x1="84" y1="271.7" x2="454" y2="271.7" stroke="#CBBFA6" stroke-dasharray="4 4"/><line x1="84" y1="399.3" x2="454" y2="399.3" stroke="#CBBFA6" stroke-dasharray="4 4"/><line x1="84" y1="527.0" x2="454" y2="527.0" stroke="#CBBFA6" stroke-dasharray="4 4"/><rect x="91.0" y="261.9" width="30.2" height="277.1" rx="3" fill="#255E4B" opacity="0.72"/><rect x="127.2" y="354.4" width="30.2" height="184.6" rx="3" fill="#C8431A" opacity="0.95"/><rect x="163.4" y="404.5" width="30.2" height="134.5" rx="3" fill="#C8431A" opacity="0.86"/><rect x="199.6" y="311.3" width="30.2" height="227.7" rx="3" fill="#255E4B" opacity="0.88"/><rect x="235.8" y="441.3" width="30.2" height="97.7" rx="3" fill="#1B1E24" opacity="0.60"/><rect x="272.0" y="316.7" width="30.2" height="222.3" rx="3" fill="#C8431A" opacity="0.81"/><rect x="308.2" y="455.5" width="30.2" height="83.5" rx="3" fill="#C8431A" opacity="0.59"/><rect x="344.4" y="508.1" width="30.2" height="30.9" rx="3" fill="#C8431A" opacity="0.86"/><rect x="380.6" y="443.9" width="30.2" height="95.1" rx="3" fill="#C8431A" opacity="0.93"/><rect x="416.8" y="361.9" width="30.2" height="177.1" rx="3" fill="#C8431A" opacity="0.95"/>
+  <rect x="530" y="128" width="110" height="40" rx="20" fill="#255E4B"/>
+  <text x="585" y="155" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#F7F3EA" text-anchor="middle">品牌对比</text>
+  <text x="658" y="155" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#575B63">BLOG · 2026-11-01</text>
+  <text x="530" y="288" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#1B1E24">暮光网络 vs 灵动云：¥20</text>
+  <text x="530" y="350" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#1B1E24">档位节点对比与适用人群</text>
+  <line x1="530" y1="436" x2="1120" y2="436" stroke="#CBBFA6" stroke-width="2"/>
+  <text x="530" y="484" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#575B63">品牌对比 · 实用整理 · jichangtizi.pro</text>
+  <text x="1120" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#575B63" text-anchor="end">JICHANGTIZI.PRO · #353</text>
+</svg>

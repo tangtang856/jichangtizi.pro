@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="普通用户也能看懂 Ping 与 Traceroute：3 分钟定位丢包跳点">
+  <defs>
+    <linearGradient id="g-3805669459" x1="0.30" y1="0" x2="1" y2="0.61">
+      <stop offset="0%" stop-color="#16352E"/>
+      <stop offset="100%" stop-color="#214E43"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-3805669459)"/>
+  
+  <rect x="52" y="46" width="1096" height="318" rx="12" fill="#1F473E" stroke="#32665A" stroke-width="1.5"/><path d="M64 233.5 C499.2 166.6, 730.1 293.9, 1136 130.8" fill="none" stroke="#E8B04A" stroke-width="2.4" opacity="0.67"/><path d="M64 313.7 C424.2 308.4, 810.1 281.7, 1136 338.5" fill="none" stroke="#6FD1AE" stroke-width="4.6" opacity="0.52"/><path d="M64 244.0 C448.1 251.3, 871.7 70.1, 1136 283.3" fill="none" stroke="#F2F6F4" stroke-width="3.5" opacity="0.54"/><path d="M64 238.7 C487.4 226.1, 753.3 263.9, 1136 68.6" fill="none" stroke="#E8B04A" stroke-width="4.1" opacity="0.88"/><path d="M64 219.3 C545.8 130.9, 901.5 300.7, 1136 260.6" fill="none" stroke="#6FD1AE" stroke-width="1.9" opacity="0.70"/><path d="M64 199.9 C306.3 77.6, 923.4 330.6, 1136 190.4" fill="none" stroke="#F2F6F4" stroke-width="3.0" opacity="0.62"/><path d="M64 318.6 C520.2 233.6, 903.7 148.9, 1136 149.5" fill="none" stroke="#E8B04A" stroke-width="4.1" opacity="0.56"/>
+  <rect x="72" y="388" width="110" height="34" rx="4" fill="#E8B04A"/>
+  <text x="127" y="412" font-family="'Microsoft YaHei UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">故障排查</text>
+  <text x="200" y="412" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#9EBDB5">BLOG · 2026-12-06 · #659</text>
+  <text x="72" y="472" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#F2F6F4">普通用户也能看懂 Ping 与 Tracerout</text>
+  <text x="72" y="528" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#F2F6F4">e：3 分钟定位丢包跳点</text>
+  <text x="1128" y="616" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" fill="#9EBDB5" text-anchor="end">故障排查 · 实用整理 · jichangtizi.pro</text>
+</svg>

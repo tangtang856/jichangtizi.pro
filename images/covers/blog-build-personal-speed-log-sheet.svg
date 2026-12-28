@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="如何记录自己的晚高峰节点体验？简单 5 列对比表格模板">
+  <defs>
+    <linearGradient id="g-793902080" x1="0.35" y1="0" x2="1" y2="0.84">
+      <stop offset="0%" stop-color="#24333F"/>
+      <stop offset="100%" stop-color="#314656"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-793902080)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#F2B14C"/>
+  <rect x="72" y="108" width="110" height="40" rx="4" fill="#F2B14C"/>
+  <text x="127" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">维护指南</text>
+  <text x="200" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9EB1BF">BLOG · 2026-10-04</text>
+  <text x="72" y="280" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F0F4F7">如何记录自己的晚高峰节点</text>
+  <text x="72" y="342" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F0F4F7">体验？简单 5 列对比表格…</text>
+  <rect x="72" y="425" width="84" height="6" fill="#E36B44"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#9EB1BF">维护指南 · 实用整理 · jichangtizi.pro</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9EB1BF">jichangtizi.pro · #480</text>
+  <g transform="rotate(-14.8 946 325)">
+          <rect x="784.8" y="150.6" width="300" height="346" rx="10" fill="#F2B14C" stroke="#42596B" stroke-width="1.5" opacity="0.68"/>
+          
+        </g><g transform="rotate(-1.6 946 325)">
+          <rect x="783.1" y="151.2" width="300" height="346" rx="10" fill="#E36B44" stroke="#42596B" stroke-width="1.5" opacity="0.78"/>
+          
+        </g><g transform="rotate(-1.0 946 325)">
+          <rect x="795.5" y="140.2" width="300" height="346" rx="10" fill="#2B3E4D" stroke="#42596B" stroke-width="1.5" opacity="0.88"/>
+          
+        </g><g transform="rotate(13.1 946 325)">
+          <rect x="803.9" y="152.8" width="300" height="346" rx="10" fill="#24333F" stroke="#F2B14C" stroke-width="3" opacity="0.98"/>
+          <rect x="829.8891108101234" y="184.75961615517735" width="124" height="12" rx="3" fill="#F2B14C"/>
+          <rect x="829.8891108101234" y="214.75961615517735" width="201.62958238981665" height="9" rx="3" fill="#F0F4F7" opacity="0.7"/>
+          <rect x="829.8891108101234" y="236.75961615517735" width="119.64461986869573" height="9" rx="3" fill="#9EB1BF" opacity="0.6"/>
+          <rect x="829.8891108101234" y="258.75961615517735" width="138.7973181128502" height="9" rx="3" fill="#9EB1BF" opacity="0.5"/>
+        </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="注册节点服务为什么要单独准备邮箱？账号隔离与密码管理">
+  <defs>
+    <linearGradient id="g-3305457092" x1="0.09" y1="0" x2="1" y2="0.83">
+      <stop offset="0%" stop-color="#E6EBF0"/>
+      <stop offset="100%" stop-color="#D4DCE5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-3305457092)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#B4C1CE" stroke-width="2"/>
+  <rect x="76" y="102" width="110" height="40" rx="4" fill="#17212B"/>
+  <text x="131" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#E6EBF0" text-anchor="middle">隐私安全</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#2E4E6E" text-anchor="end">#192</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#17212B">注册节点服务为什么要单独</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#17212B">准备邮箱？账号隔离与密…</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#2E4E6E"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#4F5D6B">隐私安全 · 实用整理 · jichangtizi.pro</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#4F5D6B">BLOG · 2026-12-18 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#CBD5DF" stroke="#B4C1CE" stroke-width="1.5"/><line x1="778" y1="198.0" x2="1106" y2="198.0" stroke="#B4C1CE" stroke-dasharray="4 4"/><line x1="778" y1="304.7" x2="1106" y2="304.7" stroke="#B4C1CE" stroke-dasharray="4 4"/><line x1="778" y1="411.3" x2="1106" y2="411.3" stroke="#B4C1CE" stroke-dasharray="4 4"/><line x1="778" y1="518.0" x2="1106" y2="518.0" stroke="#B4C1CE" stroke-dasharray="4 4"/><rect x="785.0" y="193.6" width="20.7" height="336.4" rx="3" fill="#C8431A" opacity="0.65"/><rect x="811.7" y="343.5" width="20.7" height="186.5" rx="3" fill="#17212B" opacity="0.95"/><rect x="838.3" y="342.0" width="20.7" height="188.0" rx="3" fill="#17212B" opacity="0.95"/><rect x="865.0" y="328.6" width="20.7" height="201.4" rx="3" fill="#C8431A" opacity="0.94"/><rect x="891.7" y="349.8" width="20.7" height="180.2" rx="3" fill="#17212B" opacity="0.65"/><rect x="918.3" y="333.9" width="20.7" height="196.1" rx="3" fill="#2E4E6E" opacity="0.98"/><rect x="945.0" y="396.2" width="20.7" height="133.8" rx="3" fill="#C8431A" opacity="0.83"/><rect x="971.7" y="427.2" width="20.7" height="102.8" rx="3" fill="#2E4E6E" opacity="0.56"/><rect x="998.3" y="210.0" width="20.7" height="320.0" rx="3" fill="#17212B" opacity="0.73"/><rect x="1025.0" y="314.1" width="20.7" height="215.9" rx="3" fill="#2E4E6E" opacity="0.71"/><rect x="1051.7" y="355.4" width="20.7" height="174.6" rx="3" fill="#17212B" opacity="0.84"/><rect x="1078.3" y="307.9" width="20.7" height="222.1" rx="3" fill="#17212B" opacity="0.62"/>
+</svg>

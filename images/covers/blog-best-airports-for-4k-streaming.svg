@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Netflix 与 YouTube 4K 观影党选哪家？带宽与解锁维度盘点">
+  <defs>
+    <linearGradient id="g-3696114503" x1="0.13" y1="0" x2="1" y2="0.73">
+      <stop offset="0%" stop-color="#F7E7DF"/>
+      <stop offset="100%" stop-color="#EDD2C5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-3696114503)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#D4B09F" stroke-width="2"/>
+  <rect x="76" y="102" width="110" height="40" rx="4" fill="#2B1F1B"/>
+  <text x="131" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#F7E7DF" text-anchor="middle">品牌对比</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#B63A17" text-anchor="end">#903</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#2B1F1B">Netflix 与 YouTube 4K 观</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#2B1F1B">影党选哪家？带宽与解锁…</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#B63A17"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#6F544A">品牌对比 · 实用整理 · jichangtizi.pro</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#6F544A">BLOG · 2026-11-11 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#E6C6B7" stroke="#D4B09F" stroke-width="1.5"/><line x1="778" y1="198.0" x2="1106" y2="198.0" stroke="#D4B09F" stroke-dasharray="4 4"/><line x1="778" y1="304.7" x2="1106" y2="304.7" stroke="#D4B09F" stroke-dasharray="4 4"/><line x1="778" y1="411.3" x2="1106" y2="411.3" stroke="#D4B09F" stroke-dasharray="4 4"/><line x1="778" y1="518.0" x2="1106" y2="518.0" stroke="#D4B09F" stroke-dasharray="4 4"/><rect x="785.0" y="453.9" width="39.7" height="76.1" rx="3" fill="#2B4C65" opacity="0.86"/><rect x="830.7" y="469.8" width="39.7" height="60.2" rx="3" fill="#2B1F1B" opacity="0.98"/><rect x="876.4" y="435.9" width="39.7" height="94.1" rx="3" fill="#2B1F1B" opacity="0.74"/><rect x="922.1" y="406.5" width="39.7" height="123.5" rx="3" fill="#2B4C65" opacity="0.85"/><rect x="967.9" y="297.1" width="39.7" height="232.9" rx="3" fill="#B63A17" opacity="0.82"/><rect x="1013.6" y="268.7" width="39.7" height="261.3" rx="3" fill="#B63A17" opacity="0.93"/><rect x="1059.3" y="265.4" width="39.7" height="264.6" rx="3" fill="#B63A17" opacity="0.89"/>
+</svg>

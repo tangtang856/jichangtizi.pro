@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="为什么测速网站跑得很快，实际打开网页却很卡？">
+  <defs>
+    <linearGradient id="g-3113376803" x1="0.20" y1="0" x2="1" y2="0.82">
+      <stop offset="0%" stop-color="#F7E7DF"/>
+      <stop offset="100%" stop-color="#EDD2C5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-3113376803)"/>
+  
+  <rect x="36" y="36" width="1128" height="603" rx="8" fill="none" stroke="#D4B09F" stroke-width="2"/>
+  <rect x="76" y="102" width="110" height="40" rx="4" fill="#2B1F1B"/>
+  <text x="131" y="129" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#F7E7DF" text-anchor="middle">故障排查</text>
+  <text x="1122" y="129" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="#B63A17" text-anchor="end">#603</text>
+  <text x="76" y="272" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#2B1F1B">为什么测速网站跑得很快，</text>
+  <text x="76" y="334" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#2B1F1B">实际打开网页却很卡？</text>
+  <rect x="76" y="424" width="110" height="8" rx="4" fill="#B63A17"/>
+  <text x="76" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#6F544A">故障排查 · 实用整理 · jichangtizi.pro</text>
+  <text x="76" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#6F544A">BLOG · 2026-12-05 · jichangtizi.pro</text>
+  <rect x="758" y="162" width="368" height="392" rx="12" fill="#E6C6B7" stroke="#D4B09F" stroke-width="1.5"/><path d="M770 240.4 L770 238.4 L788 232.6 L806 227.6 L824 223.8 L842 221.6 L860 221.2 L878 222.6 L896 225.8 L914 230.3 L932 235.8 L950 241.7 L968 247.5 L986 252.7 L1004 256.6 L1022 259.0 L1040 259.7 L1058 258.4 L1076 255.5 L1094 251.1 L1112 245.7" fill="none" stroke="#2B1F1B" stroke-width="4.8" stroke-linecap="round" opacity="0.35"/><path d="M770 282.9 L770 271.9 L788 257.7 L806 249.5 L824 249.4 L842 257.4 L860 271.5 L878 288.4 L896 303.9 L914 314.4 L932 317.2 L950 311.8 L968 299.4 L986 283.0 L1004 266.5 L1022 254.1 L1040 248.5 L1058 251.3 L1076 261.7 L1094 277.2 L1112 294.0" fill="none" stroke="#2B1F1B" stroke-width="3.0" stroke-linecap="round" opacity="0.45"/><path d="M770 325.3 L770 347.4 L788 330.7 L806 312.0 L824 298.3 L842 294.5 L860 302.3 L878 318.5 L896 337.3 L914 351.7 L932 356.3 L950 349.4 L968 333.5 L986 314.7 L1004 299.8 L1022 294.4 L1040 300.4 L1058 315.7 L1076 334.6 L1094 350.0 L1112 356.3" fill="none" stroke="#2B1F1B" stroke-width="3.1" stroke-linecap="round" opacity="0.55"/><path d="M770 367.8 L770 351.3 L788 370.5 L806 388.8 L824 399.7 L842 399.3 L860 387.7 L878 369.2 L896 350.1 L914 337.3 L932 335.3 L950 344.7 L968 362.3 L986 381.8 L1004 396.4 L1022 400.9 L1040 393.7 L1058 377.3 L1076 357.6 L1094 341.5 L1112 334.7" fill="none" stroke="#2B4C65" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/><path d="M770 410.3 L770 392.5 L788 401.8 L806 413.9 L824 424.8 L842 431.0 L860 430.4 L878 423.2 L896 411.9 L914 399.9 L932 391.4 L950 389.0 L968 393.6 L986 403.6 L1004 415.7 L1022 426.1 L1040 431.4 L1058 429.7 L1076 421.7 L1094 409.9 L1112 398.3" fill="none" stroke="#2B1F1B" stroke-width="3.7" stroke-linecap="round" opacity="0.75"/><path d="M770 452.7 L770 480.9 L788 472.4 L806 458.4 L824 442.9 L842 430.0 L860 423.5 L878 425.2 L896 434.5 L914 448.9 L932 464.4 L950 476.6 L968 482.2 L986 479.5 L1004 469.4 L1022 454.6 L1040 439.3 L1058 427.8 L1076 423.2 L1094 426.8 L1112 437.7" fill="none" stroke="#B63A17" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="节点下载快但上传图片失败？了解 MTU 分片问题与简单排查">
+  <defs>
+    <linearGradient id="g-3655181123" x1="0.05" y1="0" x2="1" y2="0.94">
+      <stop offset="0%" stop-color="#E3EBE6"/>
+      <stop offset="100%" stop-color="#D0DDD5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-3655181123)"/>
+  
+  <rect x="0" y="0" width="1200" height="12" fill="#1F5C47"/>
+  <rect x="64" y="108" width="410" height="455" rx="12" fill="#C8D6CD" stroke="#B2C4B8" stroke-width="1.5"/><path d="M76 199.0 L76 175.0 L94 169.7 L112 167.0 L130 166.9 L148 169.7 L166 174.9 L184 182.2 L202 191.0 L220 200.4 L238 209.7 L256 218.1 L274 224.9 L292 229.4 L310 231.4 L328 230.5 L346 226.9 L364 220.9 L382 213.1 L400 204.0 L418 194.5 L436 185.4 L454 177.5" fill="none" stroke="#18241F" stroke-width="4.6" stroke-linecap="round" opacity="0.35"/><path d="M76 258.1 L76 265.7 L94 277.8 L112 284.6 L130 284.2 L148 276.8 L166 264.4 L184 250.2 L202 238.2 L220 231.6 L238 232.2 L256 239.8 L274 252.3 L292 266.4 L310 278.3 L328 284.8 L346 284.0 L364 276.2 L382 263.6 L400 249.5 L418 237.7 L436 231.5 L454 232.4" fill="none" stroke="#18241F" stroke-width="2.7" stroke-linecap="round" opacity="0.47"/><path d="M76 317.3 L76 289.9 L94 299.4 L112 314.3 L130 330.1 L148 342.1 L166 346.4 L184 342.0 L202 330.0 L220 314.2 L238 299.3 L256 289.9 L274 288.8 L292 296.4 L310 310.4 L328 326.4 L346 339.7 L364 346.2 L382 343.9 L400 333.5 L418 318.2 L436 302.6 L454 291.5" fill="none" stroke="#C8431A" stroke-width="4.1" stroke-linecap="round" opacity="0.59"/><path d="M76 376.5 L76 357.4 L94 367.7 L112 379.4 L130 390.7 L148 399.6 L166 404.8 L184 405.4 L202 401.3 L220 393.2 L238 382.4 L256 370.6 L274 359.8 L292 351.6 L310 347.5 L328 348.1 L346 353.2 L364 362.1 L382 373.4 L400 385.1 L418 395.4 L436 402.7 L454 405.7" fill="none" stroke="#18241F" stroke-width="5.1" stroke-linecap="round" opacity="0.71"/><path d="M76 435.6 L76 413.1 L94 436.1 L112 458.9 L130 473.9 L148 476.2 L166 465.0 L184 444.0 L202 420.2 L220 401.5 L238 394.2 L256 400.7 L274 418.8 L292 442.5 L310 463.9 L328 475.9 L346 474.5 L364 460.1 L382 437.6 L400 414.4 L418 398.3 L436 394.6 L454 404.5" fill="none" stroke="#1F5C47" stroke-width="2.5" stroke-linecap="round" opacity="0.83"/>
+  <rect x="530" y="128" width="110" height="40" rx="20" fill="#C8431A"/>
+  <text x="585" y="155" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#E3EBE6" text-anchor="middle">故障排查</text>
+  <text x="658" y="155" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#4A5F55">BLOG · 2026-12-14</text>
+  <text x="530" y="288" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#18241F">节点下载快但上传图片失败</text>
+  <text x="530" y="350" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="42" font-weight="800" fill="#18241F">？了解 MTU 分片问题与简…</text>
+  <line x1="530" y1="436" x2="1120" y2="436" stroke="#B2C4B8" stroke-width="2"/>
+  <text x="530" y="484" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#4A5F55">故障排查 · 实用整理 · jichangtizi.pro</text>
+  <text x="1120" y="592" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#4A5F55" text-anchor="end">JICHANGTIZI.PRO · #423</text>
+</svg>

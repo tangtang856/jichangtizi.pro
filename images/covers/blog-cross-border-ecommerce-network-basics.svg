@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="跨境电商卖家日常网络环境基础：稳定 IP 与多端管理常识">
+  <defs>
+    <linearGradient id="g-325028463" x1="0.07" y1="0" x2="1" y2="0.62">
+      <stop offset="0%" stop-color="#16352E"/>
+      <stop offset="100%" stop-color="#214E43"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-325028463)"/>
+  
+  <rect x="52" y="46" width="1096" height="318" rx="12" fill="#1F473E" stroke="#32665A" stroke-width="1.5"/><clipPath id="cl-8574668"><rect x="52" y="46" width="1096" height="318" rx="12"/></clipPath><g clip-path="url(#cl-8574668)"><polygon points="8.918411435559392,384 29.106029257178307,384 124.07349713752046,26 103.88587931590155,26" fill="#E8B04A" opacity="0.80"/><polygon points="169.12391559180938,384 198.3354918896886,384 270.9656258561382,26 241.75404955825903,26" fill="#6FD1AE" opacity="0.42"/><polygon points="358.5344133411002,384 383.69330895006925,384 500.66106318602607,26 475.50216757705704,26" fill="#F2F6F4" opacity="0.52"/><polygon points="527.5176138223283,384 561.5964491937443,384 657.2889627834916,26 623.2101274120755,26" fill="#E8B04A" opacity="0.54"/><polygon points="715.2404015839899,384 733.3293440367894,384 844.1294953099319,26 826.0405528571324,26" fill="#6FD1AE" opacity="0.88"/><polygon points="881.5557748790432,384 911.5516702889997,384 962.2860733199466,26 932.29017790999,26" fill="#F2F6F4" opacity="0.87"/><polygon points="1065.1046182717464,384 1105.8001166302047,384 1213.6331215174205,26 1172.9376231589622,26" fill="#E8B04A" opacity="0.54"/></g>
+  <rect x="72" y="388" width="129" height="34" rx="4" fill="#E8B04A"/>
+  <text x="136.5" y="412" font-family="'Microsoft YaHei UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI与办公</text>
+  <text x="219" y="412" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#9EBDB5">BLOG · 2026-11-24 · #763</text>
+  <text x="72" y="472" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#F2F6F4">跨境电商卖家日常网络环境基础：稳定</text>
+  <text x="72" y="528" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#F2F6F4">IP 与多端管理常识</text>
+  <text x="1128" y="616" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" fill="#9EBDB5" text-anchor="end">AI与办公 · 实用整理 · jichangtizi.pro</text>
+</svg>

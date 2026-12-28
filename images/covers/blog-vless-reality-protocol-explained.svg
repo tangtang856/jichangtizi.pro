@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="VLESS 与 REALITY 是什么关系？新手也能看懂的组合原理">
+  <defs>
+    <linearGradient id="g-1113387338" x1="0.12" y1="0" x2="1" y2="0.78">
+      <stop offset="0%" stop-color="#8C351D"/>
+      <stop offset="100%" stop-color="#B54727"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-1113387338)"/>
+  
+  <rect x="52" y="46" width="1096" height="318" rx="12" fill="#742B17" stroke="#C86446" stroke-width="1.5"/><circle cx="600" cy="205" r="46.1" fill="none" stroke="#C86446" stroke-width="1.3" stroke-dasharray="none"/><circle cx="600" cy="205" r="86.2" fill="none" stroke="#C86446" stroke-width="1.3" stroke-dasharray="5 5"/><circle cx="600" cy="205" r="116.0" fill="none" stroke="#C86446" stroke-width="1.3" stroke-dasharray="none"/><line x1="642.9" y1="226.8" x2="563.4" y2="261.9" stroke="#1B1E24" stroke-width="2.8" opacity="0.72"/><line x1="613.6" y1="310.4" x2="526.8" y2="204.2" stroke="#FFD07A" stroke-width="2.0" opacity="0.72"/><line x1="563.4" y1="261.9" x2="526.8" y2="204.2" stroke="#1B1E24" stroke-width="2.7" opacity="0.72"/><line x1="526.8" y1="204.2" x2="615.1" y2="140.1" stroke="#FFD07A" stroke-width="3.1" opacity="0.72"/><line x1="569.6" y1="166.1" x2="651.0" y2="184.0" stroke="#1B1E24" stroke-width="2.2" opacity="0.72"/><line x1="615.1" y1="140.1" x2="651.0" y2="184.0" stroke="#FFD07A" stroke-width="2.7" opacity="0.72"/><line x1="651.0" y1="184.0" x2="642.9" y2="226.8" stroke="#1B1E24" stroke-width="2.2" opacity="0.72"/><circle cx="642.9" cy="226.8" r="8.6" fill="#FFD07A" stroke="#8C351D" stroke-width="3"/><circle cx="613.6" cy="310.4" r="8.5" fill="#FFF8F3" stroke="#8C351D" stroke-width="3"/><circle cx="563.4" cy="261.9" r="10.6" fill="#1B1E24" stroke="#8C351D" stroke-width="3"/><circle cx="526.8" cy="204.2" r="10.7" fill="#FFF8F3" stroke="#8C351D" stroke-width="3"/><circle cx="569.6" cy="166.1" r="6.7" fill="#1B1E24" stroke="#8C351D" stroke-width="3"/><circle cx="615.1" cy="140.1" r="14.9" fill="#FFF8F3" stroke="#8C351D" stroke-width="3"/><circle cx="651.0" cy="184.0" r="6.8" fill="#1B1E24" stroke="#8C351D" stroke-width="3"/>
+  <rect x="72" y="388" width="110" height="34" rx="4" fill="#FFD07A"/>
+  <text x="127" y="412" font-family="'Microsoft YaHei UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">传输协议</text>
+  <text x="200" y="412" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#F1CBBF">BLOG · 2026-10-23 · #138</text>
+  <text x="72" y="472" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#FFF8F3">VLESS 与 REALITY 是什么关系？新手</text>
+  <text x="72" y="528" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="800" fill="#FFF8F3">也能看懂的组合原理</text>
+  <text x="1128" y="616" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" fill="#F1CBBF" text-anchor="end">传输协议 · 实用整理 · jichangtizi.pro</text>
+</svg>

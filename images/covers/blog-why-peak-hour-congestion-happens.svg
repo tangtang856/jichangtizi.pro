@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="为什么晚上 8 到 11 点最容易卡顿？跨境出口拥堵原理解析">
+  <defs>
+    <linearGradient id="g-4250505393" x1="0.07" y1="0" x2="1" y2="0.99">
+      <stop offset="0%" stop-color="#1C2636"/>
+      <stop offset="100%" stop-color="#29384F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g-4250505393)"/>
+  
+  <rect x="0" y="0" width="14" height="675" fill="#48B894"/>
+  <rect x="72" y="108" width="110" height="40" rx="4" fill="#48B894"/>
+  <text x="127" y="135" font-family="'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">线路架构</text>
+  <text x="200" y="135" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9DAABA">BLOG · 2026-10-17</text>
+  <text x="72" y="280" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F2F5F9">为什么晚上 8 到 11 点最容</text>
+  <text x="72" y="342" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="43" font-weight="800" fill="#F2F5F9">易卡顿？跨境出口拥堵原…</text>
+  <rect x="72" y="425" width="84" height="6" fill="#F09D51"/>
+  <text x="72" y="476" font-family="'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#9DAABA">线路架构 · 实用整理 · jichangtizi.pro</text>
+  <text x="72" y="598" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#9DAABA">jichangtizi.pro · #793</text>
+  <rect x="760" y="120" width="372" height="410" rx="12" fill="#243146" stroke="#3B4D6A" stroke-width="1.5"/><path d="M772 493.8 C873.9 402.0, 1040.5 145.7, 1120 490.6" fill="none" stroke="#48B894" stroke-width="4.2" opacity="0.47"/><path d="M772 350.8 C944.5 250.4, 1036.2 239.6, 1120 394.9" fill="none" stroke="#F09D51" stroke-width="4.5" opacity="0.76"/><path d="M772 183.4 C935.8 303.3, 1034.4 426.0, 1120 393.5" fill="none" stroke="#F2F5F9" stroke-width="2.6" opacity="0.72"/><path d="M772 280.4 C915.0 369.1, 991.2 455.1, 1120 437.7" fill="none" stroke="#48B894" stroke-width="1.9" opacity="0.78"/><path d="M772 203.0 C865.2 272.2, 1029.6 465.4, 1120 184.2" fill="none" stroke="#F09D51" stroke-width="4.1" opacity="0.65"/><path d="M772 371.5 C913.6 426.0, 1038.5 450.2, 1120 407.9" fill="none" stroke="#F2F5F9" stroke-width="4.2" opacity="0.77"/><path d="M772 353.7 C911.6 477.9, 994.3 365.1, 1120 429.6" fill="none" stroke="#48B894" stroke-width="3.5" opacity="0.84"/><path d="M772 210.1 C846.8 184.8, 1034.0 401.3, 1120 171.7" fill="none" stroke="#F09D51" stroke-width="2.1" opacity="0.75"/><path d="M772 386.3 C895.7 529.1, 952.6 344.4, 1120 491.0" fill="none" stroke="#F2F5F9" stroke-width="4.0" opacity="0.65"/><path d="M772 317.9 C921.8 433.3, 1009.0 228.7, 1120 239.1" fill="none" stroke="#48B894" stroke-width="2.1" opacity="0.69"/><path d="M772 362.0 C905.2 373.9, 1050.6 503.4, 1120 172.6" fill="none" stroke="#F09D51" stroke-width="2.8" opacity="0.45"/>
+</svg>
